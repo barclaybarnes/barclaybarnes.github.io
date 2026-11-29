@@ -4,7 +4,7 @@
 // value = old fallback (0 to 1), used at half weight only when save is missing.
 // windows: when the deal runs. days: 0=Sun..6=Sat. from/to: local hour (24h). No windows = any time.
 // verified: false when the terms came from a headline or summary and need checking in the app.
-window.DEALS_CHECKED = "2026-11-28";
+window.DEALS_CHECKED = "2026-11-29";
 window.DEALS = [
   {
     id: "shakeshack-bogo", item: "Single ShackBurger (second one free)", save: 7.0, chain: "Shake Shack", cuisine: "burgers",
@@ -286,6 +286,27 @@ window.DEALS = [
     value: 0.5, start: "2026-11-30", end: "2026-11-30", verified: false,
     source: "https://www.brandeating.com/2026/11/2026-black-friday-cyber-monday-deals.html"
   },
+  {
+    id: "mcd-2-breakfast", item: "One breakfast sandwich for $2 (not bagel sandwiches)", save: 2.8, chain: "McDonald's", cuisine: "breakfast",
+    title: "$2 breakfast sandwich, once a week",
+    how: "McDonald's app deal, order for pickup during breakfast hours. Once a week through Dec 31, participating locations",
+    value: 0.4, end: "2026-12-31", windows: [{ days: [0, 1, 2, 3, 4, 5, 6], from: 5, to: 11 }], verified: true,
+    source: "https://www.brandeating.com/2026/11/mcdonalds-2-dollar-breakfast-sandwich-deal-and-free-medium-fries-deal-through-end-of-2026.html"
+  },
+  {
+    id: "mcd-qpc-meal-8", item: "Quarter Pounder with Cheese meal (medium fries and drink) for $8", save: 3.0, chain: "McDonald's", cuisine: "burgers",
+    title: "$8 Quarter Pounder with Cheese meal",
+    how: "McDonald's, limited time, no end date listed. Whether it needs the app is not stated",
+    value: 0.25, verified: false,
+    source: "https://www.brandeating.com/2026/11/mcdonalds-8-dollar-quarter-pounder-with-cheese-meal-deal.html"
+  },
+  {
+    id: "churchs-8pc-499", item: "8 pieces of chicken for $4.99", save: 10.0, chain: "Church's Texas Chicken", cuisine: "chicken",
+    title: "Cyber Monday: 8 pieces of chicken for $4.99 for rewards members",
+    how: "Church's Texas Chicken rewards members, Nov 30 only. Redeem through the Church's app for pickup or in store",
+    value: 0.6, start: "2026-11-30", end: "2026-11-30", verified: false,
+    source: "https://www.brandeating.com/2026/11/2026-black-friday-cyber-monday-deals.html"
+  },
   // ---- Signed-in app offers (Uber Eats pickup feed, item prices read from each store page). Refreshed daily at 7:34 AM ET. ----
 ];
 
@@ -328,7 +349,8 @@ window.CHAINS = {
   "Jimmy John's": { re: /jimmy john'?s/i, cuisine: "subs" },
   "Panera": { re: /^panera\b/i, cuisine: "sitdown" },
   "Papa Johns": { re: /papa john'?s/i, cuisine: "pizza" },
-  "Dunkin'": { re: /^dunkin/i, cuisine: "coffee" }
+  "Dunkin'": { re: /^dunkin/i, cuisine: "coffee" },
+  "Church's Texas Chicken": { re: /church'?s (texas )?chicken/i, cuisine: "chicken" }
 };
 
 window.MED_RE = {
