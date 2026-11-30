@@ -4,7 +4,7 @@
 // value = old fallback (0 to 1), used at half weight only when save is missing.
 // windows: when the deal runs. days: 0=Sun..6=Sat. from/to: local hour (24h). No windows = any time.
 // verified: false when the terms came from a headline or summary and need checking in the app.
-window.DEALS_CHECKED = "2026-11-29";
+window.DEALS_CHECKED = "2026-11-30";
 window.DEALS = [
   {
     id: "shakeshack-bogo", item: "Single ShackBurger (second one free)", save: 7.0, chain: "Shake Shack", cuisine: "burgers",
@@ -196,25 +196,11 @@ window.DEALS = [
     source: "https://www.mealslash.com/deals/this-week"
   },
   {
-    id: "moes-bogo-bf", item: "Second entree free (buy one entree)", save: 11.0, chain: "Moe's", cuisine: "mexican",
-    title: "Black Friday weekend: buy one entree, get one free for Moe Rewards members",
-    how: "Moe's app or website, order for pickup, Moe Rewards members. Nov 27 to 29. No minimum or code listed",
-    value: 0.5, start: "2026-11-27", end: "2026-11-29", verified: false,
-    source: "https://thefreebieguy.com/black-friday-freebies-deals/"
-  },
-  {
     id: "jm-2off-email", item: "One Regular or Giant sub, $2 off", save: 2.0, chain: "Jersey Mike's", cuisine: "subs",
     title: "$2 off a Regular or Giant sub with an Email and Text Club code",
     how: "Promo code sent to Jersey Mike's Email and Text Club members in MyMike's. Use in the app or online for pickup",
     value: 0.15, end: "2027-02-28", verified: false,
     source: "https://dealsfinders.com/fastfood-coupons/"
-  },
-  {
-    id: "bk-bogo-ocs", item: "Second Original Chicken Sandwich free (buy one)", save: 6.0, chain: "Burger King", cuisine: "burgers",
-    title: "Buy one Original Chicken Sandwich, get one free",
-    how: "Burger King app or website, Royal Perks offer, order for pickup. Terms from a summary only; check the app's Offers tab",
-    value: 0.5, end: "2026-11-29", verified: false,
-    source: "https://www.mealslash.com/deals/this-week"
   },
   {
     id: "bk-bf-free-sandwich", item: "One sandwich: Cheeseburger, Original Chicken Sandwich or Croissan'wich (free with $5+)", save: 6.0, chain: "Burger King", cuisine: "burgers",
@@ -228,13 +214,6 @@ window.DEALS = [
     title: "$1 Chalupa Supreme with a $15+ app order",
     how: "Taco Bell app, Rewards members, order for pickup. Once per member",
     value: 0.2, end: "2026-12-04", verified: false,
-    source: "https://sporked.com/article/every-fast-food-deal-this-week-10/"
-  },
-  {
-    id: "kk-1-dozen", item: "Second dozen Original Glazed for $1 (buy a regular-price dozen or 16 Minis)", save: 13.0, chain: "Krispy Kreme", cuisine: "dessert",
-    title: "$1 dozen Original Glazed with a regular-price dozen",
-    how: "Krispy Kreme Rewards members, in the app, online for pickup or in shop",
-    value: 0.5, end: "2026-11-29", verified: false,
     source: "https://sporked.com/article/every-fast-food-deal-this-week-10/"
   },
   {
@@ -273,13 +252,6 @@ window.DEALS = [
     source: "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
   },
   {
-    id: "kk-12-dozens-bf", item: "Original Glazed or Assorted dozen for $12 each (up to four dozens)", save: 6.5, chain: "Krispy Kreme", cuisine: "dessert",
-    title: "Black Friday weekend: up to 4 dozens for $12 each",
-    how: "Krispy Kreme shop, app or online for pickup. Nov 27 to 29. Redemption details not listed; check the app",
-    value: 0.35, start: "2026-11-27", end: "2026-11-29", verified: false,
-    source: "https://www.brandeating.com/2026/11/2026-black-friday-cyber-monday-deals.html"
-  },
-  {
     id: "hardees-half-double-cb", item: "Double Cheeseburger, half off", save: 3.2, chain: "Hardee's", cuisine: "burgers",
     title: "Cyber Monday: half-price Double Cheeseburgers",
     how: "Hardee's, Nov 30 only. Whether it needs the app or My Rewards is not stated; check the app",
@@ -306,6 +278,34 @@ window.DEALS = [
     how: "Church's Texas Chicken rewards members, Nov 30 only. Redeem through the Church's app for pickup or in store",
     value: 0.6, start: "2026-11-30", end: "2026-11-30", verified: false,
     source: "https://www.brandeating.com/2026/11/2026-black-friday-cyber-monday-deals.html"
+  },
+  {
+    id: "jj-toasted-bogo", item: "Second 8-inch Toasted or Favorite sandwich free (equal or lesser value)", save: 8.5, chain: "Jimmy John's", cuisine: "subs",
+    title: "Buy one Toasted or Favorite sandwich, get one free",
+    code: "TOASTED", how: "Jimmy John's app or website, JJ Rewards members, order for pickup. One per member, Nov 27 to 30",
+    value: 0.5, start: "2026-11-27", end: "2026-11-30", verified: true,
+    source: "https://dealsfinders.com/fastfood-coupons/"
+  },
+  {
+    id: "tacobell-tuesday-drops", chain: "Taco Bell", cuisine: "mexican",
+    title: "Tuesday Drops: weekly app deal ($1 tacos, burritos or nachos, or a free item)",
+    how: "Taco Bell app, Rewards members. Drops Tuesdays at 5 PM Eastern; the item changes each week and supplies are limited",
+    value: 0.3, windows: [{ days: [2], from: 17, to: 24 }], verified: false,
+    source: "https://dealsfinders.com/fastfood-coupons/"
+  },
+  {
+    id: "wendys-frosty-keytag", item: "Free Frosty each visit (after buying a $3 Frosty Key Tag)", save: 2.0, chain: "Wendy's", cuisine: "dessert",
+    title: "Frosty Key Tag: free Frosty with every visit through Jan 31",
+    how: "Buy the $3 Frosty Key Tag in store, then show it for one free Frosty per transaction",
+    value: 0.2, end: "2027-01-31", verified: true,
+    source: "https://sporked.com/article/every-fast-food-deal-this-week-10/"
+  },
+  {
+    id: "huddle-wed-waffle", item: "Golden waffle (free with an $8+ purchase or an entree)", save: 4.0, chain: "Huddle House", cuisine: "breakfast",
+    title: "Waffle Wednesdays: free golden waffle with an $8+ purchase",
+    how: "Huddle House, Wednesdays. Whether it works for app pickup is not stated; ask in store. No end date listed",
+    value: 0.3, windows: [{ days: [3] }], verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
   },
   // ---- Signed-in app offers (Uber Eats pickup feed, item prices read from each store page). Refreshed daily at 7:34 AM ET. ----
 ];
