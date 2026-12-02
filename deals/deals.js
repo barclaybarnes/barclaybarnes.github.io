@@ -4,7 +4,7 @@
 // value = old fallback (0 to 1), used at half weight only when save is missing.
 // windows: when the deal runs. days: 0=Sun..6=Sat. from/to: local hour (24h). No windows = any time.
 // verified: false when the terms came from a headline or summary and need checking in the app.
-window.DEALS_CHECKED = "2026-12-01";
+window.DEALS_CHECKED = "2026-12-02";
 window.DEALS = [
   {
     id: "shakeshack-sunday", item: "Chicken Shack, single ShackBurger or 6-piece chicken bites, up to $9.99", save: 8.5, chain: "Shake Shack", cuisine: "chicken",
@@ -271,6 +271,20 @@ window.DEALS = [
     how: "Wendy's app, Rewards offer, order for pickup. No end date listed",
     value: 0.1, verified: false,
     source: "https://www.brandeating.com/p/current-menu-promotions.html"
+  },
+  {
+    id: "dominos-half-off-dec", item: "Any menu-price pizza, 50% off", save: 9.0, chain: "Domino's", cuisine: "pizza",
+    title: "50% off all menu-price pizzas, ordered online",
+    how: "Domino's app or website, choose carryout. Listing says it runs through Dec 9; check the app since dates conflict",
+    value: 0.5, end: "2026-12-09", verified: false,
+    source: "https://www.mealslash.com/deals/this-week"
+  },
+  {
+    id: "churchs-6wings-599", item: "6-piece wings with one dipping sauce for $5.99", save: 2.0, chain: "Church's Texas Chicken", cuisine: "chicken",
+    title: "Wing deals: 6 wings $5.99, 9 wings $8.99, 24 wings $19.99",
+    how: "Church's Texas Chicken, in store or app pickup. Also a $4.49 Texas 3-piece Feast. Through Dec 27",
+    value: 0.2, end: "2026-12-27", verified: true,
+    source: "https://sporked.com/article/every-fast-food-deal-this-week-9/"
   },
   // ---- Signed-in app offers (Uber Eats pickup feed, item prices read from each store page). Refreshed daily at 7:34 AM ET. ----
 ];
