@@ -4,7 +4,7 @@
 // value = old fallback (0 to 1), used at half weight only when save is missing.
 // windows: when the deal runs. days: 0=Sun..6=Sat. from/to: local hour (24h). No windows = any time.
 // verified: false when the terms came from a headline or summary and need checking in the app.
-window.DEALS_CHECKED = "2026-12-03";
+window.DEALS_CHECKED = "2026-12-04";
 window.DEALS = [
   {
     id: "shakeshack-sunday", item: "Chicken Shack, single ShackBurger or 6-piece chicken bites, up to $9.99", save: 8.5, chain: "Shake Shack", cuisine: "chicken",
@@ -31,8 +31,8 @@ window.DEALS = [
     id: "wendys-daves", item: "Dave's Single, half off", save: 3.5, chain: "Wendy's", cuisine: "burgers",
     title: "Half off a Dave's Single with any purchase",
     code: "FOXBIGNOON", how: "Wendy's app, Rewards members, once a week",
-    value: 0.3, end: "2026-12-04", verified: true,
-    source: "https://sporked.com/article/every-fast-food-deal-this-week-9/"
+    value: 0.3, end: "2026-12-05", verified: true,
+    source: "https://daily.slickdeals.net/food/best-fast-food-deals-this-week/"
   },
   {
     id: "popeyes-wings", item: "6-piece wings", save: 7.5, chain: "Popeyes", cuisine: "chicken",
@@ -154,20 +154,6 @@ window.DEALS = [
     source: "https://www.brandeating.com/p/current-menu-promotions.html"
   },
   {
-    id: "subway-2fl-1299", item: "Two footlongs for $12.99 total", save: 9.0, chain: "Subway", cuisine: "subs",
-    title: "2 footlongs for $12.99",
-    code: "1299FL", how: "Subway app or website, Sub Club members. End date estimated from a countdown",
-    value: 0.4, end: "2026-12-03", verified: false,
-    source: "https://www.dealsonmeals.app/national"
-  },
-  {
-    id: "subway-fl-699", item: "One footlong for $6.99", save: 4.0, chain: "Subway", cuisine: "subs",
-    title: "Any footlong for $6.99",
-    code: "FOOTLONG699", how: "Subway app or website, Sub Club members. End date estimated from a countdown",
-    value: 0.35, end: "2026-12-03", verified: false,
-    source: "https://www.dealsonmeals.app/national"
-  },
-  {
     id: "dunkin-wed-donut", item: "One classic donut (free with a full-price medium or larger drink)", save: 1.8, chain: "Dunkin'", cuisine: "coffee",
     title: "Free classic donut with a medium drink on Wednesdays",
     how: "Dunkin' app, weekly Rewards offer in the Offers tab",
@@ -286,6 +272,41 @@ window.DEALS = [
     value: 0.2, end: "2026-12-27", verified: true,
     source: "https://sporked.com/article/every-fast-food-deal-this-week-9/"
   },
+  {
+    id: "cava-12days", chain: "CAVA", cuisine: "mediterranean",
+    title: "12 Days of Delight: daily in-app rewards (points, free food or merch)",
+    how: "CAVA app, Rewards members. Open the app each day through Dec 12 to claim; the prize changes daily, so the item varies",
+    value: 0.2, start: "2026-12-01", end: "2026-12-12", verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
+  {
+    id: "crumbl-daily-rewards", chain: "Crumbl", cuisine: "dessert",
+    title: "Daily in-app rewards and sweepstakes, Dec 4 to 15",
+    how: "Crumbl app, check the Rewards tab each day. Prize amounts not stated",
+    value: 0.15, start: "2026-12-04", end: "2026-12-15", verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
+  {
+    id: "sonic-bogo-entree", item: "Second a la carte entree free (excludes Sonic Smashers and limited-time items)", save: 5.0, chain: "Sonic", cuisine: "burgers",
+    title: "BOGO entree once a week for Sonic Rewards members",
+    how: "Sonic app, Rewards members, order ahead for pickup. Once a week through Jan 3. Some users say it is not showing in the app",
+    value: 0.45, end: "2027-01-03", verified: false,
+    source: "https://daily.slickdeals.net/food/best-fast-food-deals-this-week/"
+  },
+  {
+    id: "bojangles-iced-coffee", item: "Bo's iced coffee (free with a $1+ purchase)", save: 2.5, chain: "Bojangles", cuisine: "chicken",
+    title: "Free Bo's iced coffee with a $1+ purchase, 2 to 4 PM",
+    code: "ICEICEBABY", how: "Bojangles app or website, enter the code at checkout and choose pickup. Daily 2 to 4 PM. No end date listed",
+    value: 0.25, windows: [{ days: [0, 1, 2, 3, 4, 5, 6], from: 14, to: 16 }], verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
+  {
+    id: "applebees-wing-ticket", item: "6 boneless wings (free with a $15+ online order)", save: 7.0, chain: "Applebee's", cuisine: "sitdown",
+    title: "NFL Wing Ticket: 6 free boneless wings each week with a $15+ online order",
+    how: "Applebee's Club members get a weekly code. Use it Sunday to Thursday on an online or app order for pickup. Through Jan 10",
+    value: 0.4, end: "2027-01-10", windows: [{ days: [0, 1, 2, 3, 4] }], verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
   // ---- Signed-in app offers (Uber Eats pickup feed, item prices read from each store page). Refreshed daily at 7:34 AM ET. ----
 ];
 
@@ -329,7 +350,10 @@ window.CHAINS = {
   "Panera": { re: /^panera\b/i, cuisine: "sitdown" },
   "Papa Johns": { re: /papa john'?s/i, cuisine: "pizza" },
   "Dunkin'": { re: /^dunkin/i, cuisine: "coffee" },
-  "Church's Texas Chicken": { re: /church'?s (texas )?chicken/i, cuisine: "chicken" }
+  "Church's Texas Chicken": { re: /church'?s (texas )?chicken/i, cuisine: "chicken" },
+  "Sonic": { re: /^sonic\b/i, cuisine: "burgers" },
+  "Bojangles": { re: /bojangles/i, cuisine: "chicken" },
+  "Applebee's": { re: /applebee'?s/i, cuisine: "sitdown" }
 };
 
 window.MED_RE = {
