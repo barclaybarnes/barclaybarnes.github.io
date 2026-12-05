@@ -4,7 +4,7 @@
 // value = old fallback (0 to 1), used at half weight only when save is missing.
 // windows: when the deal runs. days: 0=Sun..6=Sat. from/to: local hour (24h). No windows = any time.
 // verified: false when the terms came from a headline or summary and need checking in the app.
-window.DEALS_CHECKED = "2026-12-04";
+window.DEALS_CHECKED = "2026-12-05";
 window.DEALS = [
   {
     id: "shakeshack-sunday", item: "Chicken Shack, single ShackBurger or 6-piece chicken bites, up to $9.99", save: 8.5, chain: "Shake Shack", cuisine: "chicken",
@@ -168,13 +168,6 @@ window.DEALS = [
     source: "https://dealsfinders.com/fastfood-coupons/"
   },
   {
-    id: "tacobell-chalupa-1", item: "Chalupa Supreme for $1 (with a $15+ app order)", save: 4.0, chain: "Taco Bell", cuisine: "mexican",
-    title: "$1 Chalupa Supreme with a $15+ app order",
-    how: "Taco Bell app, Rewards members, order for pickup. Once per member",
-    value: 0.2, end: "2026-12-04", verified: false,
-    source: "https://sporked.com/article/every-fast-food-deal-this-week-10/"
-  },
-  {
     id: "dunkin-fri-donut", item: "One classic donut (free with a drink)", save: 1.8, chain: "Dunkin'", cuisine: "coffee",
     title: "Free classic donut with a drink on Fridays, starting Black Friday",
     how: "Dunkin' app or scan your Rewards ID, Rewards members. Fridays Nov 27 to Dec 11, participating stores",
@@ -306,6 +299,27 @@ window.DEALS = [
     how: "Applebee's Club members get a weekly code. Use it Sunday to Thursday on an online or app order for pickup. Through Jan 10",
     value: 0.4, end: "2027-01-10", windows: [{ days: [0, 1, 2, 3, 4] }], verified: false,
     source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
+  {
+    id: "sonic-tue-cheeseburger", item: "Single-patty cheeseburger, half off", save: 2.5, chain: "Sonic", cuisine: "burgers",
+    title: "Half-price single-patty cheeseburgers on Tuesdays after 5 PM",
+    how: "Sonic app or website, order ahead for pickup. Tuesdays after 5 PM through Dec 29. Check the app's Offers tab",
+    value: 0.3, end: "2026-12-29", windows: [{ days: [2], from: 17, to: 24 }], verified: false,
+    source: "https://dealseek.com/shopping-guides/december-food-deals-and-freebies"
+  },
+  {
+    id: "sonic-half-drinks", item: "Drinks and slushes, half off", save: 1.5, chain: "Sonic", cuisine: "burgers",
+    title: "Half-price drinks and slushes every day",
+    how: "Sonic app, Rewards members, order ahead for pickup. Daily through Jan 4",
+    value: 0.2, end: "2027-01-04", verified: false,
+    source: "https://daily.slickdeals.net/food/best-fast-food-deals-this-week/"
+  },
+  {
+    id: "shakeshack-app-sides", item: "Fountain soda for $2, fries for $4, or a shake for $6 (not limited-time shakes)", save: 1.5, chain: "Shake Shack", cuisine: "burgers",
+    title: "$2 sodas, $4 fries and $6 shakes on app or web orders",
+    how: "Shake Shack app or website, order for pickup. Participating Shacks. No end date listed",
+    value: 0.15, verified: false,
+    source: "https://www.brandeating.com/p/current-menu-promotions.html"
   },
   // ---- Signed-in app offers (Uber Eats pickup feed, item prices read from each store page). Refreshed daily at 7:34 AM ET. ----
 ];
