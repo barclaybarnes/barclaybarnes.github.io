@@ -4,7 +4,7 @@
 // value = old fallback (0 to 1), used at half weight only when save is missing.
 // windows: when the deal runs. days: 0=Sun..6=Sat. from/to: local hour (24h). No windows = any time.
 // verified: false when the terms came from a headline or summary and need checking in the app.
-window.DEALS_CHECKED = "2026-12-05";
+window.DEALS_CHECKED = "2026-12-06";
 window.DEALS = [
   {
     id: "shakeshack-sunday", item: "Chicken Shack, single ShackBurger or 6-piece chicken bites, up to $9.99", save: 8.5, chain: "Shake Shack", cuisine: "chicken",
@@ -26,13 +26,6 @@ window.DEALS = [
     how: "Subway app, Sub Club members. Limited time, no end date listed",
     value: 0.4, verified: false,
     source: "https://sporked.com/article/every-fast-food-deal-this-week-9/"
-  },
-  {
-    id: "wendys-daves", item: "Dave's Single, half off", save: 3.5, chain: "Wendy's", cuisine: "burgers",
-    title: "Half off a Dave's Single with any purchase",
-    code: "FOXBIGNOON", how: "Wendy's app, Rewards members, once a week",
-    value: 0.3, end: "2026-12-05", verified: true,
-    source: "https://daily.slickdeals.net/food/best-fast-food-deals-this-week/"
   },
   {
     id: "popeyes-wings", item: "6-piece wings", save: 7.5, chain: "Popeyes", cuisine: "chicken",
@@ -321,6 +314,48 @@ window.DEALS = [
     value: 0.15, verified: false,
     source: "https://www.brandeating.com/p/current-menu-promotions.html"
   },
+  {
+    id: "shakeshack-ourtreat-wk1", item: "Single ShackBurger (free with a $10+ purchase)", save: 7.5, chain: "Shake Shack", cuisine: "burgers",
+    title: "Compliments of the Shack: free Single ShackBurger with $10+",
+    code: "OURTREAT", how: "Shake Shack app, website or kiosk, or tell the cashier. Week 1 deal from Dec 6; a new deal drops Tuesday Dec 8 with the same code",
+    value: 0.45, start: "2026-12-06", end: "2026-12-07", verified: true,
+    source: "https://sporked.com/?p=86218"
+  },
+  {
+    id: "moes-welcome-day", item: "Regular burrito or bowl for $6", save: 4.5, chain: "Moe's", cuisine: "mexican",
+    title: "Welcome to Moe's Day: $6 burritos and bowls, Dec 9 only",
+    how: "In store or online for pickup at participating Moe's. Online orders may need Moe Rewards",
+    value: 0.4, start: "2026-12-09", end: "2026-12-09", verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
+  {
+    id: "krispykreme-5-dozen", item: "Second dozen Original Glazed for $5 (with any dozen bought)", save: 12.0, chain: "Krispy Kreme", cuisine: "dessert",
+    title: "$5 Original Glazed dozen with any dozen, ends Dec 6",
+    how: "Krispy Kreme shop, drive-thru or app pickup. Terms only from a deal roundup; check the app",
+    value: 0.5, end: "2026-12-06", verified: false,
+    source: "https://www.mealslash.com/deals/this-week"
+  },
+  {
+    id: "krystal-holiday-haul", item: "10 Krystal sliders for $9.94", save: 8.0, chain: "Krystal", cuisine: "burgers",
+    title: "Holiday Haul: 10 sliders for $9.94 on weekends",
+    how: "Krystal, Saturdays and Sundays through Jan 3. Order in store or in the Krystal app for pickup",
+    value: 0.4, end: "2027-01-03", windows: [{ days: [0, 6] }], verified: false,
+    source: "https://dealseek.com/shopping-guides/december-food-deals-and-freebies"
+  },
+  {
+    id: "popeyes-2-sandwiches-9", item: "Two chicken sandwiches for $9", save: 3.5, chain: "Popeyes", cuisine: "chicken",
+    title: "2 chicken sandwiches for $9",
+    how: "Popeyes app offer, order for pickup. No end date listed",
+    value: 0.25, verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
+  {
+    id: "tsc-6-acai", item: "Acai bowl for $6", save: 3.5, chain: "Tropical Smoothie", cuisine: "smoothie",
+    title: "$6 acai bowls in the app",
+    how: "Tropical Smoothie Cafe app, order for pickup. Terms and end date not listed",
+    value: 0.3, verified: false,
+    source: "https://www.mealslash.com/deals/this-week"
+  },
   // ---- Signed-in app offers (Uber Eats pickup feed, item prices read from each store page). Refreshed daily at 7:34 AM ET. ----
 ];
 
@@ -367,7 +402,8 @@ window.CHAINS = {
   "Church's Texas Chicken": { re: /church'?s (texas )?chicken/i, cuisine: "chicken" },
   "Sonic": { re: /^sonic\b/i, cuisine: "burgers" },
   "Bojangles": { re: /bojangles/i, cuisine: "chicken" },
-  "Applebee's": { re: /applebee'?s/i, cuisine: "sitdown" }
+  "Applebee's": { re: /applebee'?s/i, cuisine: "sitdown" },
+  "Krystal": { re: /^krystal\b/i, cuisine: "burgers" }
 };
 
 window.MED_RE = {
