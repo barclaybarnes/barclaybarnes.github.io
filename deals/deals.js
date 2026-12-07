@@ -4,7 +4,7 @@
 // value = old fallback (0 to 1), used at half weight only when save is missing.
 // windows: when the deal runs. days: 0=Sun..6=Sat. from/to: local hour (24h). No windows = any time.
 // verified: false when the terms came from a headline or summary and need checking in the app.
-window.DEALS_CHECKED = "2026-12-06";
+window.DEALS_CHECKED = "2026-12-07";
 window.DEALS = [
   {
     id: "shakeshack-sunday", item: "Chicken Shack, single ShackBurger or 6-piece chicken bites, up to $9.99", save: 8.5, chain: "Shake Shack", cuisine: "chicken",
@@ -182,13 +182,6 @@ window.DEALS = [
     source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
   },
   {
-    id: "subway-bf-bundle-22", item: "Bundle: two footlongs, two 20-oz fountain drinks and six cookies for $22", save: 11.0, chain: "Subway", cuisine: "subs",
-    title: "Black Friday Bundle: 2 footlongs, 2 drinks and 6 cookies for $22",
-    how: "Subway app or website, Sub Club members, order for pickup. One per member, Nov 27 to Dec 6",
-    value: 0.35, start: "2026-11-27", end: "2026-12-06", verified: true,
-    source: "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
-  },
-  {
     id: "mcd-2-breakfast", item: "One breakfast sandwich for $2 (not bagel sandwiches)", save: 2.8, chain: "McDonald's", cuisine: "breakfast",
     title: "$2 breakfast sandwich, once a week",
     how: "McDonald's app deal, order for pickup during breakfast hours. Once a week through Dec 31, participating locations",
@@ -329,13 +322,6 @@ window.DEALS = [
     source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
   },
   {
-    id: "krispykreme-5-dozen", item: "Second dozen Original Glazed for $5 (with any dozen bought)", save: 12.0, chain: "Krispy Kreme", cuisine: "dessert",
-    title: "$5 Original Glazed dozen with any dozen, ends Dec 6",
-    how: "Krispy Kreme shop, drive-thru or app pickup. Terms only from a deal roundup; check the app",
-    value: 0.5, end: "2026-12-06", verified: false,
-    source: "https://www.mealslash.com/deals/this-week"
-  },
-  {
     id: "krystal-holiday-haul", item: "10 Krystal sliders for $9.94", save: 8.0, chain: "Krystal", cuisine: "burgers",
     title: "Holiday Haul: 10 sliders for $9.94 on weekends",
     how: "Krystal, Saturdays and Sundays through Jan 3. Order in store or in the Krystal app for pickup",
@@ -355,6 +341,13 @@ window.DEALS = [
     how: "Tropical Smoothie Cafe app, order for pickup. Terms and end date not listed",
     value: 0.3, verified: false,
     source: "https://www.mealslash.com/deals/this-week"
+  },
+  {
+    id: "tacobell-chalupa-combo-3", item: "Naked Chicken Chalupa and a medium fountain drink for $3", save: 4.5, chain: "Taco Bell", cuisine: "mexican",
+    title: "$3 Naked Chicken Chalupa and medium drink combo",
+    how: "Taco Bell app or website, order for pickup. Up to four combos per order, participating locations. Limited time, no end date listed",
+    value: 0.4, start: "2026-12-01", verified: true,
+    source: "https://www.brandeating.com/2026/12/taco-bell-3-dollar-naked-chicken-chalupa-and-drink-combo.html"
   },
   // ---- Signed-in app offers (Uber Eats pickup feed, item prices read from each store page). Refreshed daily at 7:34 AM ET. ----
 ];
