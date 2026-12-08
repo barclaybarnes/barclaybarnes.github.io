@@ -4,7 +4,7 @@
 // value = old fallback (0 to 1), used at half weight only when save is missing.
 // windows: when the deal runs. days: 0=Sun..6=Sat. from/to: local hour (24h). No windows = any time.
 // verified: false when the terms came from a headline or summary and need checking in the app.
-window.DEALS_CHECKED = "2026-12-07";
+window.DEALS_CHECKED = "2026-12-08";
 window.DEALS = [
   {
     id: "shakeshack-sunday", item: "Chicken Shack, single ShackBurger or 6-piece chicken bites, up to $9.99", save: 8.5, chain: "Shake Shack", cuisine: "chicken",
@@ -17,7 +17,7 @@ window.DEALS = [
     id: "subway-happyhour", item: "Second footlong, half off", save: 5.0, chain: "Subway", cuisine: "subs",
     title: "Second footlong 50% off",
     code: "BOGO50", how: "Subway app or website. 4 PM to close on weekdays, all day on weekends",
-    value: 0.25, windows: [{ days: [1, 2, 3, 4, 5], from: 16, to: 24 }, { days: [0, 6] }], verified: true,
+    value: 0.25, end: "2027-01-04", windows: [{ days: [1, 2, 3, 4, 5], from: 16, to: 24 }, { days: [0, 6] }], verified: true,
     source: "https://sporked.com/article/every-fast-food-deal-this-week-9/"
   },
   {
@@ -308,11 +308,11 @@ window.DEALS = [
     source: "https://www.brandeating.com/p/current-menu-promotions.html"
   },
   {
-    id: "shakeshack-ourtreat-wk1", item: "Single ShackBurger (free with a $10+ purchase)", save: 7.5, chain: "Shake Shack", cuisine: "burgers",
-    title: "Compliments of the Shack: free Single ShackBurger with $10+",
-    code: "OURTREAT", how: "Shake Shack app, website or kiosk, or tell the cashier. Week 1 deal from Dec 6; a new deal drops Tuesday Dec 8 with the same code",
-    value: 0.45, start: "2026-12-06", end: "2026-12-07", verified: true,
-    source: "https://sporked.com/?p=86218"
+    id: "shakeshack-ourtreat-wk2", chain: "Shake Shack", cuisine: "burgers",
+    title: "Compliments of the Shack, week 2: free item with $10+ (item not announced yet)",
+    code: "OURTREAT", how: "Shake Shack app, website or kiosk, order for pickup. Not drive-thru or third-party delivery. Week of Dec 8 to 14; check the app for this week's free item",
+    value: 0.4, start: "2026-12-08", end: "2026-12-14", verified: false,
+    source: "https://livingonthecheap.com/shake-shack-free-daily-burger-holidays/"
   },
   {
     id: "moes-welcome-day", item: "Regular burrito or bowl for $6", save: 4.5, chain: "Moe's", cuisine: "mexican",
@@ -338,9 +338,9 @@ window.DEALS = [
   {
     id: "tsc-6-acai", item: "Acai bowl for $6", save: 3.5, chain: "Tropical Smoothie", cuisine: "smoothie",
     title: "$6 acai bowls in the app",
-    how: "Tropical Smoothie Cafe app, order for pickup. Terms and end date not listed",
-    value: 0.3, verified: false,
-    source: "https://www.mealslash.com/deals/this-week"
+    how: "Tropical Smoothie Cafe app or website, Tropic Rewards members, order for pickup. Through Dec 13",
+    value: 0.3, end: "2026-12-13", verified: false,
+    source: "https://thefreebieguy.com/cheap-tuesday-food-deals/"
   },
   {
     id: "tacobell-chalupa-combo-3", item: "Naked Chicken Chalupa and a medium fountain drink for $3", save: 4.5, chain: "Taco Bell", cuisine: "mexican",
@@ -348,6 +348,13 @@ window.DEALS = [
     how: "Taco Bell app or website, order for pickup. Up to four combos per order, participating locations. Limited time, no end date listed",
     value: 0.4, start: "2026-12-01", verified: true,
     source: "https://www.brandeating.com/2026/12/taco-bell-3-dollar-naked-chicken-chalupa-and-drink-combo.html"
+  },
+  {
+    id: "krispykreme-rudolph", item: "One Rudolph doughnut (free with a purchase)", save: 2.0, chain: "Krispy Kreme", cuisine: "dessert",
+    title: "Free Rudolph doughnut with any purchase for Rewards members",
+    how: "Krispy Kreme Rewards members, in the app or scan in shop. Through Dec 23",
+    value: 0.2, end: "2026-12-23", verified: false,
+    source: "https://thefreebieguy.com/cheap-tuesday-food-deals/"
   },
   // ---- Signed-in app offers (Uber Eats pickup feed, item prices read from each store page). Refreshed daily at 7:34 AM ET. ----
 ];
