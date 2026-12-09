@@ -4,7 +4,7 @@
 // value = old fallback (0 to 1), used at half weight only when save is missing.
 // windows: when the deal runs. days: 0=Sun..6=Sat. from/to: local hour (24h). No windows = any time.
 // verified: false when the terms came from a headline or summary and need checking in the app.
-window.DEALS_CHECKED = "2026-12-08";
+window.DEALS_CHECKED = "2026-12-09";
 window.DEALS = [
   {
     id: "shakeshack-sunday", item: "Chicken Shack, single ShackBurger or 6-piece chicken bites, up to $9.99", save: 8.5, chain: "Shake Shack", cuisine: "chicken",
@@ -356,6 +356,48 @@ window.DEALS = [
     value: 0.2, end: "2026-12-23", verified: false,
     source: "https://thefreebieguy.com/cheap-tuesday-food-deals/"
   },
+  {
+    id: "jm-2offreg4u", item: "One Regular sub, $2 off", save: 2.0, chain: "Jersey Mike's", cuisine: "subs",
+    title: "$2 off any Regular sub with code 2OFFREG4U",
+    code: "2OFFREG4U", how: "Jersey Mike's app only, signed in to MyMike's Rewards, order for pickup. Listed through Sep 16, 2027",
+    value: 0.15, end: "2027-09-16", verified: false,
+    source: "https://dealsfinders.com/fastfood-coupons/"
+  },
+  {
+    id: "arbys-1-fries", item: "Any-size curly or crinkle fries for $1", save: 2.3, chain: "Arby's", cuisine: "burgers",
+    title: "$1 fries, any size, once a week in December",
+    how: "Arby's app or website, Loaded Rewards members, order for pickup. Once a week through Dec 31",
+    value: 0.2, end: "2026-12-31", verified: false,
+    source: "https://dealsfinders.com/fastfood-coupons/"
+  },
+  {
+    id: "wingstop-30for30", item: "30 classic bone-in wings for $30", save: 8.0, chain: "Wingstop", cuisine: "chicken",
+    title: "30 wings for $30 on Thursdays and Sundays",
+    how: "Wingstop, Thursdays and Sundays through Jan 3. Whether it works on app or online carryout orders is not confirmed; ask in store",
+    value: 0.35, end: "2027-01-03", windows: [{ days: [0, 4] }], verified: false,
+    source: "https://dealsfinders.com/fastfood-coupons/"
+  },
+  {
+    id: "smashburger-bogo50", item: "Second menu item, half off", save: 4.5, chain: "Smashburger", cuisine: "burgers",
+    title: "Weekday afternoons: buy one item, get a second half off",
+    how: "Smashburger app, SmashRewards members, order for pickup. Weekdays 2 to 5 PM local, once a day, through Dec 31",
+    value: 0.3, end: "2026-12-31", windows: [{ days: [1, 2, 3, 4, 5], from: 14, to: 17 }], verified: true,
+    source: "https://sporked.com/article/every-fast-food-deal-this-week-11/"
+  },
+  {
+    id: "tmad-bogo-1211", item: "Junior or regular Chicken Teriyaki Bowl, free with any regular or large bowl", save: 10.0, chain: "Teriyaki Madness", cuisine: "asian",
+    title: "National Chicken Teriyaki Day: free Chicken Teriyaki Bowl with a bowl, Dec 11 only",
+    how: "Mad Rewards members (join before Dec 11). In store, online or in the Teriyaki Madness app; order for pickup",
+    value: 0.5, start: "2026-12-11", end: "2026-12-11", verified: true,
+    source: "https://www.franchising.com/news/20261203_buy_one_get_one_go_mad_teriyaki_madness_celebrates_national_chicken_teriyak.html"
+  },
+  {
+    id: "daves-app-bites-5", item: "6-piece Dave's Bites for $5 (also $3 fries or a $1 small drink, one per order)", save: 3.0, chain: "Dave's Hot Chicken", cuisine: "chicken",
+    title: "App deals: $5 six-piece Dave's Bites, $3 fries, $1 small drink",
+    how: "Dave's Hot Chicken app, order for pickup. One per order. No end date listed",
+    value: 0.25, verified: false,
+    source: "https://sporked.com/article/every-fast-food-deal-this-week-11/"
+  },
   // ---- Signed-in app offers (Uber Eats pickup feed, item prices read from each store page). Refreshed daily at 7:34 AM ET. ----
 ];
 
@@ -403,7 +445,12 @@ window.CHAINS = {
   "Sonic": { re: /^sonic\b/i, cuisine: "burgers" },
   "Bojangles": { re: /bojangles/i, cuisine: "chicken" },
   "Applebee's": { re: /applebee'?s/i, cuisine: "sitdown" },
-  "Krystal": { re: /^krystal\b/i, cuisine: "burgers" }
+  "Krystal": { re: /^krystal\b/i, cuisine: "burgers" },
+  "Arby's": { re: /^arby'?s/i, cuisine: "burgers" },
+  "Wingstop": { re: /wingstop/i, cuisine: "chicken" },
+  "Smashburger": { re: /smashburger/i, cuisine: "burgers" },
+  "Teriyaki Madness": { re: /teriyaki madness/i, cuisine: "asian" },
+  "Dave's Hot Chicken": { re: /dave'?s hot chicken/i, cuisine: "chicken" }
 };
 
 window.MED_RE = {
