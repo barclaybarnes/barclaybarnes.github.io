@@ -4,7 +4,7 @@
 // value = old fallback (0 to 1), used at half weight only when save is missing.
 // windows: when the deal runs. days: 0=Sun..6=Sat. from/to: local hour (24h). No windows = any time.
 // verified: false when the terms came from a headline or summary and need checking in the app.
-window.DEALS_CHECKED = "2026-12-09";
+window.DEALS_CHECKED = "2026-12-10";
 window.DEALS = [
   {
     id: "shakeshack-sunday", item: "Chicken Shack, single ShackBurger or 6-piece chicken bites, up to $9.99", save: 8.5, chain: "Shake Shack", cuisine: "chicken",
@@ -238,13 +238,6 @@ window.DEALS = [
     source: "https://www.brandeating.com/p/current-menu-promotions.html"
   },
   {
-    id: "dominos-half-off-dec", item: "Any menu-price pizza, 50% off", save: 9.0, chain: "Domino's", cuisine: "pizza",
-    title: "50% off all menu-price pizzas, ordered online",
-    how: "Domino's app or website, choose carryout. Listing says it runs through Dec 9; check the app since dates conflict",
-    value: 0.5, end: "2026-12-09", verified: false,
-    source: "https://www.mealslash.com/deals/this-week"
-  },
-  {
     id: "churchs-6wings-599", item: "6-piece wings with one dipping sauce for $5.99", save: 2.0, chain: "Church's Texas Chicken", cuisine: "chicken",
     title: "Wing deals: 6 wings $5.99, 9 wings $8.99, 24 wings $19.99",
     how: "Church's Texas Chicken, in store or app pickup. Also a $4.49 Texas 3-piece Feast. Through Dec 27",
@@ -308,18 +301,11 @@ window.DEALS = [
     source: "https://www.brandeating.com/p/current-menu-promotions.html"
   },
   {
-    id: "shakeshack-ourtreat-wk2", chain: "Shake Shack", cuisine: "burgers",
-    title: "Compliments of the Shack, week 2: free item with $10+ (item not announced yet)",
-    code: "OURTREAT", how: "Shake Shack app, website or kiosk, order for pickup. Not drive-thru or third-party delivery. Week of Dec 8 to 14; check the app for this week's free item",
-    value: 0.4, start: "2026-12-08", end: "2026-12-14", verified: false,
-    source: "https://livingonthecheap.com/shake-shack-free-daily-burger-holidays/"
-  },
-  {
-    id: "moes-welcome-day", item: "Regular burrito or bowl for $6", save: 4.5, chain: "Moe's", cuisine: "mexican",
-    title: "Welcome to Moe's Day: $6 burritos and bowls, Dec 9 only",
-    how: "In store or online for pickup at participating Moe's. Online orders may need Moe Rewards",
-    value: 0.4, start: "2026-12-09", end: "2026-12-09", verified: false,
-    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+    id: "shakeshack-ourtreat-wk2", item: "Chicken Shack, up to $8.99", save: 8.5, chain: "Shake Shack", cuisine: "chicken",
+    title: "Compliments of the Shack, week 2: free Chicken Shack with $10+",
+    code: "OURTREAT", how: "Shake Shack app or website, order for pickup. Not drive-thru or third-party delivery. One listing says it ends Dec 13, another Dec 14, so use it by Sunday",
+    value: 0.5, start: "2026-12-08", end: "2026-12-14", verified: false,
+    source: "https://dealsfinders.com/fastfood-coupons/"
   },
   {
     id: "krystal-holiday-haul", item: "10 Krystal sliders for $9.94", save: 8.0, chain: "Krystal", cuisine: "burgers",
@@ -397,6 +383,20 @@ window.DEALS = [
     how: "Dave's Hot Chicken app, order for pickup. One per order. No end date listed",
     value: 0.25, verified: false,
     source: "https://sporked.com/article/every-fast-food-deal-this-week-11/"
+  },
+  {
+    id: "krystal-jingle-thursdays", item: "Original Krystal sliders for $1 each, up to 5", save: 4.5, chain: "Krystal", cuisine: "burgers",
+    title: "Jingle Bucks Thursdays: $1 Original Krystals (up to 5)",
+    how: "Club Krystal members, Thursdays in December. Use the Krystal app and order for pickup, or scan in store",
+    value: 0.35, start: "2026-12-01", end: "2026-12-31", windows: [{ days: [4] }], verified: false,
+    source: "https://sporked.com/article/krystal-has-31-days-of-christmas-deals-this-year/"
+  },
+  {
+    id: "churchs-5off25-1211", item: "Whole order of $25+", save: 5.0, chain: "Church's Texas Chicken", cuisine: "chicken",
+    title: "$5 off a $25+ order, Dec 11 to 17",
+    how: "Church's Real Rewards members. Apply it in the app or online for pickup, or scan the QR code in store",
+    value: 0.2, start: "2026-12-11", end: "2026-12-17", verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
   },
   // ---- Signed-in app offers (Uber Eats pickup feed, item prices read from each store page). Refreshed daily at 7:34 AM ET. ----
 ];
