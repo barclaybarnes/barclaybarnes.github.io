@@ -4,7 +4,7 @@
 // value = old fallback (0 to 1), used at half weight only when save is missing.
 // windows: when the deal runs. days: 0=Sun..6=Sat. from/to: local hour (24h). No windows = any time.
 // verified: false when the terms came from a headline or summary and need checking in the app.
-window.DEALS_CHECKED = "2026-12-10";
+window.DEALS_CHECKED = "2026-12-11";
 window.DEALS = [
   {
     id: "shakeshack-sunday", item: "Chicken Shack, single ShackBurger or 6-piece chicken bites, up to $9.99", save: 8.5, chain: "Shake Shack", cuisine: "chicken",
@@ -397,6 +397,41 @@ window.DEALS = [
     how: "Church's Real Rewards members. Apply it in the app or online for pickup, or scan the QR code in store",
     value: 0.2, start: "2026-12-11", end: "2026-12-17", verified: false,
     source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
+  {
+    id: "arbys-bogo-sandwich-1213", item: "Second sandwich free with one bought (excludes cheesesteaks and limited-time items)", save: 6.5, chain: "Arby's", cuisine: "burgers",
+    title: "Buy one sandwich, get one free in the app, through Dec 13",
+    how: "Arby's app, Loaded Rewards members, order for pickup. Limit one",
+    value: 0.5, end: "2026-12-13", verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
+  {
+    id: "krispykreme-1dozen-1212", item: "Second dozen Original Glazed for $1 with a regular-price dozen", save: 12.5, chain: "Krispy Kreme", cuisine: "dessert",
+    title: "Day of the Dozens: $1 dozen Original Glazed with a dozen, Dec 12 only",
+    code: "12", how: "In shop or drive-thru, or online for pickup with promo code 12 (one per guest online)",
+    value: 0.5, start: "2026-12-12", end: "2026-12-12", verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
+  {
+    id: "krispykreme-sweater-1218", item: "One Original Glazed or Classic Assorted Ring doughnut", save: 1.8, chain: "Krispy Kreme", cuisine: "dessert",
+    title: "Free doughnut for wearing a holiday sweater, Dec 18 only",
+    how: "In shop, wear a holiday sweater. No purchase needed, one per guest",
+    value: 0.2, start: "2026-12-18", end: "2026-12-18", verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
+  {
+    id: "jj-8inch-599", item: "8-inch Turkey Tom, Pepe, Vito or Veggie for $5.99 (meal $8.99)", save: 2.5, chain: "Jimmy John's", cuisine: "subs",
+    title: "$5.99 8-inch Turkey Tom, Pepe, Vito or Veggie",
+    how: "Jimmy John's, order in the app or online for pickup. No end date listed",
+    value: 0.2, verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
+  {
+    id: "dunkin-2-coffee", item: "Medium hot or iced coffee for $2", save: 1.5, chain: "Dunkin'", cuisine: "coffee",
+    title: "$2 medium hot or iced coffee on app orders",
+    how: "Dunkin' app, Rewards Offers tab, order ahead for pickup. Check it is in your account",
+    value: 0.15, end: "2027-02-28", verified: false,
+    source: "https://dealsfinders.com/fastfood-coupons/"
   },
   // ---- Signed-in app offers (Uber Eats pickup feed, item prices read from each store page). Refreshed daily at 7:34 AM ET. ----
 ];
