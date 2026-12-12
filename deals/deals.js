@@ -4,7 +4,7 @@
 // value = old fallback (0 to 1), used at half weight only when save is missing.
 // windows: when the deal runs. days: 0=Sun..6=Sat. from/to: local hour (24h). No windows = any time.
 // verified: false when the terms came from a headline or summary and need checking in the app.
-window.DEALS_CHECKED = "2026-12-11";
+window.DEALS_CHECKED = "2026-12-12";
 window.DEALS = [
   {
     id: "shakeshack-sunday", item: "Chicken Shack, single ShackBurger or 6-piece chicken bites, up to $9.99", save: 8.5, chain: "Shake Shack", cuisine: "chicken",
@@ -159,13 +159,6 @@ window.DEALS = [
     how: "Promo code sent to Jersey Mike's Email and Text Club members in MyMike's. Use in the app or online for pickup",
     value: 0.15, end: "2027-02-28", verified: false,
     source: "https://dealsfinders.com/fastfood-coupons/"
-  },
-  {
-    id: "dunkin-fri-donut", item: "One classic donut (free with a drink)", save: 1.8, chain: "Dunkin'", cuisine: "coffee",
-    title: "Free classic donut with a drink on Fridays, starting Black Friday",
-    how: "Dunkin' app or scan your Rewards ID, Rewards members. Fridays Nov 27 to Dec 11, participating stores",
-    value: 0.2, start: "2026-11-27", end: "2026-12-11", windows: [{ days: [5] }], verified: false,
-    source: "https://spoonuniversity.com/news/black-friday-fast-food-deals-2026/"
   },
   {
     id: "popeyes-12for12", item: "12 bone-in or boneless wings, or 12 tenders, for $12", save: 6.0, chain: "Popeyes", cuisine: "chicken",
@@ -371,13 +364,6 @@ window.DEALS = [
     source: "https://sporked.com/article/every-fast-food-deal-this-week-11/"
   },
   {
-    id: "tmad-bogo-1211", item: "Junior or regular Chicken Teriyaki Bowl, free with any regular or large bowl", save: 10.0, chain: "Teriyaki Madness", cuisine: "asian",
-    title: "National Chicken Teriyaki Day: free Chicken Teriyaki Bowl with a bowl, Dec 11 only",
-    how: "Mad Rewards members (join before Dec 11). In store, online or in the Teriyaki Madness app; order for pickup",
-    value: 0.5, start: "2026-12-11", end: "2026-12-11", verified: true,
-    source: "https://www.franchising.com/news/20261203_buy_one_get_one_go_mad_teriyaki_madness_celebrates_national_chicken_teriyak.html"
-  },
-  {
     id: "daves-app-bites-5", item: "6-piece Dave's Bites for $5 (also $3 fries or a $1 small drink, one per order)", save: 3.0, chain: "Dave's Hot Chicken", cuisine: "chicken",
     title: "App deals: $5 six-piece Dave's Bites, $3 fries, $1 small drink",
     how: "Dave's Hot Chicken app, order for pickup. One per order. No end date listed",
@@ -433,6 +419,41 @@ window.DEALS = [
     value: 0.15, end: "2027-02-28", verified: false,
     source: "https://dealsfinders.com/fastfood-coupons/"
   },
+  {
+    id: "csc-cozy-sat", item: "Small Quick Chick, free with a Large Quick Chick", save: 8.5, chain: "Chicken Salad Chick", cuisine: "chicken",
+    title: "Cozy Saturdays: free Small Quick Chick with a Large Quick Chick",
+    code: "COZY", how: "Chicken Salad Chick app or website, order for pickup. Saturdays Dec 12 and Dec 19 only, one per order",
+    value: 0.45, start: "2026-12-12", end: "2026-12-19", windows: [{ days: [6] }], verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
+  {
+    id: "habit-doublechar-1215", item: "Double Char burger (free with an $8+ order)", save: 8.0, chain: "Habit Burger", cuisine: "burgers",
+    title: "Free Double Char with an $8+ order, through Dec 15",
+    how: "MyHabit Rewards members, in the Habit app or online for pickup, or in store",
+    value: 0.45, end: "2026-12-15", verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
+  {
+    id: "habit-charburger-2for1", item: "Second Charburger free with one bought", save: 5.5, chain: "Habit Burger", cuisine: "burgers",
+    title: "2-for-1 Charburgers, Dec 16 to 22",
+    how: "MyHabit Rewards members, in the Habit app or online for pickup, or in store",
+    value: 0.45, start: "2026-12-16", end: "2026-12-22", verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
+  {
+    id: "hardees-12days", chain: "Hardee's", cuisine: "burgers",
+    title: "12 Days of Made from Scratch Savings: a new reward each day, Dec 13 to 24",
+    how: "Hardee's app, My Rewards account. The deal changes daily, so the item varies",
+    value: 0.25, start: "2026-12-13", end: "2026-12-24", verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
+  {
+    id: "sonic-mozz-1216", item: "4-piece mozzarella sticks for $1.49", save: 2.5, chain: "Sonic", cuisine: "burgers",
+    title: "$1.49 mozzarella sticks, Dec 16 only",
+    how: "Sonic app required, order ahead for pickup",
+    value: 0.25, start: "2026-12-16", end: "2026-12-16", verified: false,
+    source: "https://www.brandeating.com/p/current-menu-promotions.html"
+  },
   // ---- Signed-in app offers (Uber Eats pickup feed, item prices read from each store page). Refreshed daily at 7:34 AM ET. ----
 ];
 
@@ -485,7 +506,9 @@ window.CHAINS = {
   "Wingstop": { re: /wingstop/i, cuisine: "chicken" },
   "Smashburger": { re: /smashburger/i, cuisine: "burgers" },
   "Teriyaki Madness": { re: /teriyaki madness/i, cuisine: "asian" },
-  "Dave's Hot Chicken": { re: /dave'?s hot chicken/i, cuisine: "chicken" }
+  "Dave's Hot Chicken": { re: /dave'?s hot chicken/i, cuisine: "chicken" },
+  "Chicken Salad Chick": { re: /chicken salad chick/i, cuisine: "chicken" },
+  "Habit Burger": { re: /habit burger/i, cuisine: "burgers" }
 };
 
 window.MED_RE = {
