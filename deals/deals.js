@@ -4,7 +4,7 @@
 // value = old fallback (0 to 1), used at half weight only when save is missing.
 // windows: when the deal runs. days: 0=Sun..6=Sat. from/to: local hour (24h). No windows = any time.
 // verified: false when the terms came from a headline or summary and need checking in the app.
-window.DEALS_CHECKED = "2026-12-12";
+window.DEALS_CHECKED = "2026-12-13";
 window.DEALS = [
   {
     id: "shakeshack-sunday", item: "Chicken Shack, single ShackBurger or 6-piece chicken bites, up to $9.99", save: 8.5, chain: "Shake Shack", cuisine: "chicken",
@@ -238,13 +238,6 @@ window.DEALS = [
     source: "https://sporked.com/article/every-fast-food-deal-this-week-9/"
   },
   {
-    id: "cava-12days", chain: "CAVA", cuisine: "mediterranean",
-    title: "12 Days of Delight: daily in-app rewards (points, free food or merch)",
-    how: "CAVA app, Rewards members. Open the app each day through Dec 12 to claim; the prize changes daily, so the item varies",
-    value: 0.2, start: "2026-12-01", end: "2026-12-12", verified: false,
-    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-  },
-  {
     id: "crumbl-daily-rewards", chain: "Crumbl", cuisine: "dessert",
     title: "Daily in-app rewards and sweepstakes, Dec 4 to 15",
     how: "Crumbl app, check the Rewards tab each day. Prize amounts not stated",
@@ -392,13 +385,6 @@ window.DEALS = [
     source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
   },
   {
-    id: "krispykreme-1dozen-1212", item: "Second dozen Original Glazed for $1 with a regular-price dozen", save: 12.5, chain: "Krispy Kreme", cuisine: "dessert",
-    title: "Day of the Dozens: $1 dozen Original Glazed with a dozen, Dec 12 only",
-    code: "12", how: "In shop or drive-thru, or online for pickup with promo code 12 (one per guest online)",
-    value: 0.5, start: "2026-12-12", end: "2026-12-12", verified: false,
-    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-  },
-  {
     id: "krispykreme-sweater-1218", item: "One Original Glazed or Classic Assorted Ring doughnut", save: 1.8, chain: "Krispy Kreme", cuisine: "dessert",
     title: "Free doughnut for wearing a holiday sweater, Dec 18 only",
     how: "In shop, wear a holiday sweater. No purchase needed, one per guest",
@@ -452,6 +438,48 @@ window.DEALS = [
     title: "$1.49 mozzarella sticks, Dec 16 only",
     how: "Sonic app required, order ahead for pickup",
     value: 0.25, start: "2026-12-16", end: "2026-12-16", verified: false,
+    source: "https://www.brandeating.com/p/current-menu-promotions.html"
+  },
+  {
+    id: "dennys-bogo-1216", item: "Second entree free with one bought", save: 12.0, chain: "Denny's", cuisine: "sitdown",
+    title: "12 Days of Denny's: buy one entree, get one free, Dec 16 only",
+    how: "Denny's Rewards members (free). Check My Offers in the app; redeem in restaurant or on an online order for pickup",
+    value: 0.5, start: "2026-12-16", end: "2026-12-16", verified: false,
+    source: "https://www.techlicious.com/blog/dennys-12-days-daily-rewards-deals-december-2026/"
+  },
+  {
+    id: "dennys-12off25-1217", item: "Whole order of $25+, $12 off", save: 12.0, chain: "Denny's", cuisine: "sitdown",
+    title: "12 Days of Denny's: $12 off a $25+ order, Dec 17 only",
+    how: "Denny's Rewards members (free). Check My Offers in the app; redeem in restaurant or on an online order for pickup",
+    value: 0.45, start: "2026-12-17", end: "2026-12-17", verified: false,
+    source: "https://www.techlicious.com/blog/dennys-12-days-daily-rewards-deals-december-2026/"
+  },
+  {
+    id: "pizzahut-3-pan-tue", item: "1-topping Personal Pan pizza for $3", save: 3.5, chain: "Pizza Hut", cuisine: "pizza",
+    title: "$3 1-topping Personal Pan pizza on carryout Tuesdays",
+    how: "Pizza Hut carryout orders on Tuesdays (app or website). No end date listed",
+    value: 0.3, windows: [{ days: [2] }], verified: false,
+    source: "https://www.brandeating.com/p/current-menu-promotions.html"
+  },
+  {
+    id: "pizzahut-bogo-wings-wed", item: "Second order of boneless wings free with one bought", save: 8.0, chain: "Pizza Hut", cuisine: "pizza",
+    title: "BOGO boneless wings on Wednesdays",
+    how: "Pizza Hut, Wednesdays. Order for carryout in the app or website; check the deal shows for carryout. No end date listed",
+    value: 0.45, windows: [{ days: [3] }], verified: false,
+    source: "https://www.brandeating.com/p/current-menu-promotions.html"
+  },
+  {
+    id: "subway-sotd-499", item: "6-inch Sub of the Day for $4.99 ($6.99 as a meal)", save: 2.5, chain: "Subway", cuisine: "subs",
+    title: "$4.99 6-inch Sub of the Day",
+    how: "Subway, in store or app pickup. The featured sub changes daily. No end date listed",
+    value: 0.2, verified: false,
+    source: "https://www.brandeating.com/p/current-menu-promotions.html"
+  },
+  {
+    id: "sonic-corndog-1222", item: "Corn dog for 99 cents", save: 1.5, chain: "Sonic", cuisine: "burgers",
+    title: "99-cent corn dogs, Dec 22 only",
+    how: "Sonic, order ahead in the app for pickup or at the drive-in",
+    value: 0.15, start: "2026-12-22", end: "2026-12-22", verified: false,
     source: "https://www.brandeating.com/p/current-menu-promotions.html"
   },
   // ---- Signed-in app offers (Uber Eats pickup feed, item prices read from each store page). Refreshed daily at 7:34 AM ET. ----
@@ -508,7 +536,9 @@ window.CHAINS = {
   "Teriyaki Madness": { re: /teriyaki madness/i, cuisine: "asian" },
   "Dave's Hot Chicken": { re: /dave'?s hot chicken/i, cuisine: "chicken" },
   "Chicken Salad Chick": { re: /chicken salad chick/i, cuisine: "chicken" },
-  "Habit Burger": { re: /habit burger/i, cuisine: "burgers" }
+  "Habit Burger": { re: /habit burger/i, cuisine: "burgers" },
+  "Denny's": { re: /denny'?s/i, cuisine: "sitdown" },
+  "Pizza Hut": { re: /pizza hut/i, cuisine: "pizza" }
 };
 
 window.MED_RE = {
