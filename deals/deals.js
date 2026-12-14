@@ -4,7 +4,7 @@
 // value = old fallback (0 to 1), used at half weight only when save is missing.
 // windows: when the deal runs. days: 0=Sun..6=Sat. from/to: local hour (24h). No windows = any time.
 // verified: false when the terms came from a headline or summary and need checking in the app.
-window.DEALS_CHECKED = "2026-12-13";
+window.DEALS_CHECKED = "2026-12-14";
 window.DEALS = [
   {
     id: "shakeshack-sunday", item: "Chicken Shack, single ShackBurger or 6-piece chicken bites, up to $9.99", save: 8.5, chain: "Shake Shack", cuisine: "chicken",
@@ -308,13 +308,6 @@ window.DEALS = [
     source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
   },
   {
-    id: "tsc-6-acai", item: "Acai bowl for $6", save: 3.5, chain: "Tropical Smoothie", cuisine: "smoothie",
-    title: "$6 acai bowls in the app",
-    how: "Tropical Smoothie Cafe app or website, Tropic Rewards members, order for pickup. Through Dec 13",
-    value: 0.3, end: "2026-12-13", verified: false,
-    source: "https://thefreebieguy.com/cheap-tuesday-food-deals/"
-  },
-  {
     id: "tacobell-chalupa-combo-3", item: "Naked Chicken Chalupa and a medium fountain drink for $3", save: 4.5, chain: "Taco Bell", cuisine: "mexican",
     title: "$3 Naked Chicken Chalupa and medium drink combo",
     how: "Taco Bell app or website, order for pickup. Up to four combos per order, participating locations. Limited time, no end date listed",
@@ -375,13 +368,6 @@ window.DEALS = [
     title: "$5 off a $25+ order, Dec 11 to 17",
     how: "Church's Real Rewards members. Apply it in the app or online for pickup, or scan the QR code in store",
     value: 0.2, start: "2026-12-11", end: "2026-12-17", verified: false,
-    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-  },
-  {
-    id: "arbys-bogo-sandwich-1213", item: "Second sandwich free with one bought (excludes cheesesteaks and limited-time items)", save: 6.5, chain: "Arby's", cuisine: "burgers",
-    title: "Buy one sandwich, get one free in the app, through Dec 13",
-    how: "Arby's app, Loaded Rewards members, order for pickup. Limit one",
-    value: 0.5, end: "2026-12-13", verified: false,
     source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
   },
   {
@@ -482,6 +468,76 @@ window.DEALS = [
     value: 0.15, start: "2026-12-22", end: "2026-12-22", verified: false,
     source: "https://www.brandeating.com/p/current-menu-promotions.html"
   },
+  {
+    id: "hardees-bogo-bng-1214", item: "Second Biscuit 'N' Gravy free with one bought", save: 3.0, chain: "Hardee's", cuisine: "breakfast",
+    title: "12 Days of Savings: BOGO Biscuit 'N' Gravy, Dec 14 only",
+    how: "Hardee's app, My Rewards. Order ahead for pickup during breakfast hours",
+    value: 0.35, start: "2026-12-14", end: "2026-12-14", windows: [{ days: [0, 1, 2, 3, 4, 5, 6], from: 5, to: 11 }], verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
+  {
+    id: "hardees-bogo-chicken-1216", item: "Second $3 Chicken Sandwich free with one bought", save: 3.0, chain: "Hardee's", cuisine: "chicken",
+    title: "12 Days of Savings: BOGO $3 Chicken Sandwich, Dec 16 only",
+    how: "Hardee's app, My Rewards. Order ahead for pickup",
+    value: 0.35, start: "2026-12-16", end: "2026-12-16", verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
+  {
+    id: "churchs-family-20-1218", item: "Full-price Family Meal, 20% off (up to $5)", save: 5.0, chain: "Church's Texas Chicken", cuisine: "chicken",
+    title: "20% off Family Meals, Dec 18 to 24",
+    how: "Church's Real Rewards members. Apply it in the app or online for pickup, or scan in store",
+    value: 0.2, start: "2026-12-18", end: "2026-12-24", verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
+  {
+    id: "potbelly-bogo-1218", item: "Original sandwich or wrap free with a BIG or Original sandwich", save: 8.0, chain: "Potbelly", cuisine: "subs",
+    title: "Potbelly Perks: free Original sandwich with a sandwich purchase, through Dec 18",
+    how: "Potbelly Perks members, app or online order for pickup. One per member",
+    value: 0.5, end: "2026-12-18", verified: false,
+    source: "https://www.franchising.com/news/20261211_seasons_eatings_potbelly_celebrates_the_holiday_season_with_a_fiveday_bogo_.html"
+  },
+  {
+    id: "potbelly-shakes-half", item: "One shake, half off (with a $5+ purchase)", save: 2.8, chain: "Potbelly", cuisine: "dessert",
+    title: "50% off a shake with $5+, weekday afternoons and weekends",
+    how: "Potbelly, weekdays after 3 PM and all weekend through Dec 31. One per transaction. App pickup or in shop",
+    value: 0.2, end: "2026-12-31", windows: [{ days: [1, 2, 3, 4, 5], from: 15, to: 24 }, { days: [0, 6] }], verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
+  {
+    id: "jasons-soup-1217", item: "Cup of soup (free with an entree)", save: 5.0, chain: "Jason's Deli", cuisine: "subs",
+    title: "Free soup with an entree, Dec 17 only",
+    how: "Jason's Deli Deli Dollars rewards, check the app. Order online for pickup or in store",
+    value: 0.3, start: "2026-12-17", end: "2026-12-17", verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
+  {
+    id: "jasons-2nd-half-1218", item: "Second entree, half off", save: 6.0, chain: "Jason's Deli", cuisine: "subs",
+    title: "Second entree 50% off, Dec 18 only",
+    how: "Jason's Deli Deli Dollars rewards, check the app. Order online for pickup or in store",
+    value: 0.3, start: "2026-12-18", end: "2026-12-18", verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
+  {
+    id: "qdoba-queso-1223", item: "Medium queso and chips (free with an entree)", save: 4.5, chain: "Qdoba", cuisine: "mexican",
+    title: "Free medium queso and chips with an entree, Dec 23 only",
+    how: "Qdoba Rewards members, app or online order for pickup",
+    value: 0.3, start: "2026-12-23", end: "2026-12-23", verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
+  {
+    id: "freddys-bogo-custard-1218", item: "Second pint or quart of frozen custard free with one bought", save: 6.0, chain: "Freddy's", cuisine: "dessert",
+    title: "BOGO pints and quarts of frozen custard, Dec 18 to 24",
+    how: "Freddy's Rewards members, app order for pickup or in store",
+    value: 0.4, start: "2026-12-18", end: "2026-12-24", verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
+  {
+    id: "chebahut-munchie-1224", item: "One Munchie side (free with a $10+ visit)", save: 3.5, chain: "Cheba Hut", cuisine: "subs",
+    title: "Free Munchie with a $10+ order, through Dec 24",
+    how: "Cheba Hut Munchie Mob rewards members, app order for pickup or in store",
+    value: 0.25, end: "2026-12-24", verified: false,
+    source: "https://www.mealslash.com/deals/this-week"
+  },
   // ---- Signed-in app offers (Uber Eats pickup feed, item prices read from each store page). Refreshed daily at 7:34 AM ET. ----
 ];
 
@@ -538,7 +594,12 @@ window.CHAINS = {
   "Chicken Salad Chick": { re: /chicken salad chick/i, cuisine: "chicken" },
   "Habit Burger": { re: /habit burger/i, cuisine: "burgers" },
   "Denny's": { re: /denny'?s/i, cuisine: "sitdown" },
-  "Pizza Hut": { re: /pizza hut/i, cuisine: "pizza" }
+  "Pizza Hut": { re: /pizza hut/i, cuisine: "pizza" },
+  "Potbelly": { re: /potbelly/i, cuisine: "subs" },
+  "Jason's Deli": { re: /jason'?s deli/i, cuisine: "subs" },
+  "Qdoba": { re: /qdoba/i, cuisine: "mexican" },
+  "Freddy's": { re: /freddy'?s frozen custard/i, cuisine: "dessert" },
+  "Cheba Hut": { re: /cheba hut/i, cuisine: "subs" }
 };
 
 window.MED_RE = {
