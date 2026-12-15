@@ -4,7 +4,7 @@
 // value = old fallback (0 to 1), used at half weight only when save is missing.
 // windows: when the deal runs. days: 0=Sun..6=Sat. from/to: local hour (24h). No windows = any time.
 // verified: false when the terms came from a headline or summary and need checking in the app.
-window.DEALS_CHECKED = "2026-12-14";
+window.DEALS_CHECKED = "2026-12-15";
 window.DEALS = [
   {
     id: "shakeshack-sunday", item: "Chicken Shack, single ShackBurger or 6-piece chicken bites, up to $9.99", save: 8.5, chain: "Shake Shack", cuisine: "chicken",
@@ -287,13 +287,6 @@ window.DEALS = [
     source: "https://www.brandeating.com/p/current-menu-promotions.html"
   },
   {
-    id: "shakeshack-ourtreat-wk2", item: "Chicken Shack, up to $8.99", save: 8.5, chain: "Shake Shack", cuisine: "chicken",
-    title: "Compliments of the Shack, week 2: free Chicken Shack with $10+",
-    code: "OURTREAT", how: "Shake Shack app or website, order for pickup. Not drive-thru or third-party delivery. One listing says it ends Dec 13, another Dec 14, so use it by Sunday",
-    value: 0.5, start: "2026-12-08", end: "2026-12-14", verified: false,
-    source: "https://dealsfinders.com/fastfood-coupons/"
-  },
-  {
     id: "krystal-holiday-haul", item: "10 Krystal sliders for $9.94", save: 8.0, chain: "Krystal", cuisine: "burgers",
     title: "Holiday Haul: 10 sliders for $9.94 on weekends",
     how: "Krystal, Saturdays and Sundays through Jan 3. Order in store or in the Krystal app for pickup",
@@ -469,13 +462,6 @@ window.DEALS = [
     source: "https://www.brandeating.com/p/current-menu-promotions.html"
   },
   {
-    id: "hardees-bogo-bng-1214", item: "Second Biscuit 'N' Gravy free with one bought", save: 3.0, chain: "Hardee's", cuisine: "breakfast",
-    title: "12 Days of Savings: BOGO Biscuit 'N' Gravy, Dec 14 only",
-    how: "Hardee's app, My Rewards. Order ahead for pickup during breakfast hours",
-    value: 0.35, start: "2026-12-14", end: "2026-12-14", windows: [{ days: [0, 1, 2, 3, 4, 5, 6], from: 5, to: 11 }], verified: false,
-    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-  },
-  {
     id: "hardees-bogo-chicken-1216", item: "Second $3 Chicken Sandwich free with one bought", save: 3.0, chain: "Hardee's", cuisine: "chicken",
     title: "12 Days of Savings: BOGO $3 Chicken Sandwich, Dec 16 only",
     how: "Hardee's app, My Rewards. Order ahead for pickup",
@@ -538,6 +524,55 @@ window.DEALS = [
     value: 0.25, end: "2026-12-24", verified: false,
     source: "https://www.mealslash.com/deals/this-week"
   },
+  {
+    id: "zaxbys-bogo-boneless", item: "Second 10-count boneless wings free with one bought", save: 11.0, chain: "Zaxby's", cuisine: "chicken",
+    title: "BOGO 10-count boneless wings in the app",
+    how: "Zaxby's app offer, order for pickup. Check the Offers tab, it may rotate. Listed through Feb 28",
+    value: 0.5, end: "2027-02-28", verified: false,
+    source: "https://dealsfinders.com/fastfood-coupons/"
+  },
+  {
+    id: "churchs-biscuits-1224", item: "Three Honey-Butter Biscuits (free with a $10+ purchase)", save: 3.5, chain: "Church's Texas Chicken", cuisine: "chicken",
+    title: "3 free Honey-Butter Biscuits with $10+, Dec 24 to 30",
+    how: "Church's Real Rewards members. Apply it in the app or online for pickup, or scan in store",
+    value: 0.25, start: "2026-12-24", end: "2026-12-30", verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
+  {
+    id: "bww-20boneless-1799", item: "Bundle: 20 boneless wings, large fries and 4 dips for $17.99", save: 7.0, chain: "Buffalo Wild Wings", cuisine: "chicken",
+    title: "$17.99 bundle: 20 boneless wings, large fries, 4 dips",
+    how: "Buffalo Wild Wings app or website, order for pickup. Limited time, no end date listed",
+    value: 0.35, verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
+  {
+    id: "moes-value-meal", item: "Moe Value Meal: junior burrito, two tacos or two burrito dippers, plus queso, chips, salsa and a drink for $9.95", save: 3.0, chain: "Moe's", cuisine: "mexican",
+    title: "$9.95 Moe Value Meal with queso, chips and drink",
+    how: "Moe's in store or app pickup. No end date listed",
+    value: 0.25, verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
+  {
+    id: "cfa-12days", chain: "Chick-fil-A", cuisine: "chicken",
+    title: "12 Days of Christmas: a free item each day at participating restaurants",
+    how: "Run by local Chick-fil-A owners, so the item (waffle fries, brownie, biscuit, etc.) and dates vary by location. Check the Chick-fil-A app Rewards tab for your restaurant",
+    value: 0.25, end: "2026-12-31", verified: false,
+    source: "https://www.nerdwallet.com/finance/news/december-restaurant-deals"
+  },
+  {
+    id: "dunkin-donut-1221", item: "One classic donut (free with a beverage)", save: 1.8, chain: "Dunkin'", cuisine: "coffee",
+    title: "Free classic donut with any drink, Dec 21 only",
+    how: "Dunkin' Rewards members. Activate in the app and order ahead for pickup or scan in store",
+    value: 0.2, start: "2026-12-21", end: "2026-12-21", verified: false,
+    source: "https://www.nerdwallet.com/finance/news/december-restaurant-deals"
+  },
+  {
+    id: "tacobell-nachofries-1222", item: "Regular Nacho Fries for $1", save: 1.5, chain: "Taco Bell", cuisine: "mexican",
+    title: "$1 Nacho Fries for the first 20,000 Rewards members, Dec 22",
+    how: "Taco Bell app, Rewards members, order for pickup. Limited to 20,000 redemptions",
+    value: 0.15, start: "2026-12-22", end: "2026-12-22", verified: false,
+    source: "https://www.nerdwallet.com/finance/news/december-restaurant-deals"
+  },
   // ---- Signed-in app offers (Uber Eats pickup feed, item prices read from each store page). Refreshed daily at 7:34 AM ET. ----
 ];
 
@@ -599,7 +634,8 @@ window.CHAINS = {
   "Jason's Deli": { re: /jason'?s deli/i, cuisine: "subs" },
   "Qdoba": { re: /qdoba/i, cuisine: "mexican" },
   "Freddy's": { re: /freddy'?s frozen custard/i, cuisine: "dessert" },
-  "Cheba Hut": { re: /cheba hut/i, cuisine: "subs" }
+  "Cheba Hut": { re: /cheba hut/i, cuisine: "subs" },
+  "Buffalo Wild Wings": { re: /buffalo wild wings/i, cuisine: "chicken" }
 };
 
 window.MED_RE = {
