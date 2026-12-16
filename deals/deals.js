@@ -4,7 +4,7 @@
 // value = old fallback (0 to 1), used at half weight only when save is missing.
 // windows: when the deal runs. days: 0=Sun..6=Sat. from/to: local hour (24h). No windows = any time.
 // verified: false when the terms came from a headline or summary and need checking in the app.
-window.DEALS_CHECKED = "2026-12-15";
+window.DEALS_CHECKED = "2026-12-16";
 window.DEALS = [
   {
     id: "shakeshack-sunday", item: "Chicken Shack, single ShackBurger or 6-piece chicken bites, up to $9.99", save: 8.5, chain: "Shake Shack", cuisine: "chicken",
@@ -238,13 +238,6 @@ window.DEALS = [
     source: "https://sporked.com/article/every-fast-food-deal-this-week-9/"
   },
   {
-    id: "crumbl-daily-rewards", chain: "Crumbl", cuisine: "dessert",
-    title: "Daily in-app rewards and sweepstakes, Dec 4 to 15",
-    how: "Crumbl app, check the Rewards tab each day. Prize amounts not stated",
-    value: 0.15, start: "2026-12-04", end: "2026-12-15", verified: false,
-    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-  },
-  {
     id: "sonic-bogo-entree", item: "Second a la carte entree free (excludes Sonic Smashers and limited-time items)", save: 5.0, chain: "Sonic", cuisine: "burgers",
     title: "BOGO entree once a week for Sonic Rewards members",
     how: "Sonic app, Rewards members, order ahead for pickup. Once a week through Jan 3. Some users say it is not showing in the app",
@@ -389,13 +382,6 @@ window.DEALS = [
     title: "Cozy Saturdays: free Small Quick Chick with a Large Quick Chick",
     code: "COZY", how: "Chicken Salad Chick app or website, order for pickup. Saturdays Dec 12 and Dec 19 only, one per order",
     value: 0.45, start: "2026-12-12", end: "2026-12-19", windows: [{ days: [6] }], verified: false,
-    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-  },
-  {
-    id: "habit-doublechar-1215", item: "Double Char burger (free with an $8+ order)", save: 8.0, chain: "Habit Burger", cuisine: "burgers",
-    title: "Free Double Char with an $8+ order, through Dec 15",
-    how: "MyHabit Rewards members, in the Habit app or online for pickup, or in store",
-    value: 0.45, end: "2026-12-15", verified: false,
     source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
   },
   {
@@ -573,6 +559,55 @@ window.DEALS = [
     value: 0.15, start: "2026-12-22", end: "2026-12-22", verified: false,
     source: "https://www.nerdwallet.com/finance/news/december-restaurant-deals"
   },
+  {
+    id: "hardees-half-sides-1217", item: "Drinks, shakes and sides, half off", save: 2.0, chain: "Hardee's", cuisine: "burgers",
+    title: "12 Days of Savings: 50% off drinks, shakes and sides, Dec 17 only",
+    how: "Hardee's app, My Rewards. Order ahead for pickup",
+    value: 0.25, start: "2026-12-17", end: "2026-12-17", verified: false,
+    source: "https://dealsfinders.com/fastfood-coupons/"
+  },
+  {
+    id: "hardees-tenders-1219", item: "3-piece chicken tenders (free with a $5+ purchase)", save: 5.0, chain: "Hardee's", cuisine: "chicken",
+    title: "12 Days of Savings: free 3-piece tenders with $5+, Dec 19 only",
+    how: "Hardee's app, My Rewards. Order ahead for pickup",
+    value: 0.4, start: "2026-12-19", end: "2026-12-19", verified: false,
+    source: "https://dealsfinders.com/fastfood-coupons/"
+  },
+  {
+    id: "hardees-2off10-1221", item: "Whole order of $10+, $2 off", save: 2.0, chain: "Hardee's", cuisine: "burgers",
+    title: "12 Days of Savings: $2 off $10+, Dec 21 only",
+    how: "Hardee's app, My Rewards. Order ahead for pickup",
+    value: 0.2, start: "2026-12-21", end: "2026-12-21", verified: false,
+    source: "https://dealsfinders.com/fastfood-coupons/"
+  },
+  {
+    id: "hardees-dblcheese-1223", item: "Double cheeseburger (free with a $10+ purchase)", save: 5.0, chain: "Hardee's", cuisine: "burgers",
+    title: "12 Days of Savings: free double cheeseburger with $10+, Dec 23 only",
+    how: "Hardee's app, My Rewards. Order ahead for pickup",
+    value: 0.4, start: "2026-12-23", end: "2026-12-23", verified: false,
+    source: "https://dealsfinders.com/fastfood-coupons/"
+  },
+  {
+    id: "hardees-sausage-biscuit", item: "Sausage Biscuit (free with a $1+ purchase)", save: 2.5, chain: "Hardee's", cuisine: "breakfast",
+    title: "Free Sausage Biscuit with a $1+ order, through Dec 24",
+    how: "Hardee's app offer, order for pickup during breakfast hours. Terms come from a deal-list summary; check the app's Offers tab",
+    value: 0.3, end: "2026-12-24", windows: [{ days: [0, 1, 2, 3, 4, 5, 6], from: 5, to: 11 }], verified: false,
+    source: "https://www.mealslash.com/deals/this-week"
+  },
+  {
+    id: "wingstop-bogo-10", item: "Second 10-piece wings free with one bought ($10+ order)", save: 13.0, chain: "Wingstop", cuisine: "chicken",
+    title: "BOGO 10-piece wings with a $10+ order",
+    how: "Wingstop app or website, order for carryout. Listed as a headline only, so check the app's offers before ordering. No end date listed",
+    value: 0.5, verified: false,
+    source: "https://www.mealslash.com/deals/this-week"
+  },
+  {
+    id: "cinnabon-cinnapack-tue", item: "Any CinnaPack, 20% off", save: 3.0, chain: "Cinnabon", cuisine: "dessert",
+    title: "Tuesdays: 20% off any CinnaPack, plus a $5 reward for a later order",
+    how: "Cinnabon Rewards members, online or in the app for pickup. The $5 reward is good through Dec 31",
+    value: 0.2, end: "2026-12-31", windows: [{ days: [2] }], verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
   // ---- Signed-in app offers (Uber Eats pickup feed, item prices read from each store page). Refreshed daily at 7:34 AM ET. ----
 ];
 
@@ -635,7 +670,8 @@ window.CHAINS = {
   "Qdoba": { re: /qdoba/i, cuisine: "mexican" },
   "Freddy's": { re: /freddy'?s frozen custard/i, cuisine: "dessert" },
   "Cheba Hut": { re: /cheba hut/i, cuisine: "subs" },
-  "Buffalo Wild Wings": { re: /buffalo wild wings/i, cuisine: "chicken" }
+  "Buffalo Wild Wings": { re: /buffalo wild wings/i, cuisine: "chicken" },
+  "Cinnabon": { re: /cinnabon/i, cuisine: "dessert" }
 };
 
 window.MED_RE = {
