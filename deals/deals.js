@@ -4,7 +4,7 @@
 // value = old fallback (0 to 1), used at half weight only when save is missing.
 // windows: when the deal runs. days: 0=Sun..6=Sat. from/to: local hour (24h). No windows = any time.
 // verified: false when the terms came from a headline or summary and need checking in the app.
-window.DEALS_CHECKED = "2026-12-16";
+window.DEALS_CHECKED = "2026-12-17";
 window.DEALS = [
   {
     id: "shakeshack-sunday", item: "Chicken Shack, single ShackBurger or 6-piece chicken bites, up to $9.99", save: 8.5, chain: "Shake Shack", cuisine: "chicken",
@@ -399,20 +399,6 @@ window.DEALS = [
     source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
   },
   {
-    id: "sonic-mozz-1216", item: "4-piece mozzarella sticks for $1.49", save: 2.5, chain: "Sonic", cuisine: "burgers",
-    title: "$1.49 mozzarella sticks, Dec 16 only",
-    how: "Sonic app required, order ahead for pickup",
-    value: 0.25, start: "2026-12-16", end: "2026-12-16", verified: false,
-    source: "https://www.brandeating.com/p/current-menu-promotions.html"
-  },
-  {
-    id: "dennys-bogo-1216", item: "Second entree free with one bought", save: 12.0, chain: "Denny's", cuisine: "sitdown",
-    title: "12 Days of Denny's: buy one entree, get one free, Dec 16 only",
-    how: "Denny's Rewards members (free). Check My Offers in the app; redeem in restaurant or on an online order for pickup",
-    value: 0.5, start: "2026-12-16", end: "2026-12-16", verified: false,
-    source: "https://www.techlicious.com/blog/dennys-12-days-daily-rewards-deals-december-2026/"
-  },
-  {
     id: "dennys-12off25-1217", item: "Whole order of $25+, $12 off", save: 12.0, chain: "Denny's", cuisine: "sitdown",
     title: "12 Days of Denny's: $12 off a $25+ order, Dec 17 only",
     how: "Denny's Rewards members (free). Check My Offers in the app; redeem in restaurant or on an online order for pickup",
@@ -446,13 +432,6 @@ window.DEALS = [
     how: "Sonic, order ahead in the app for pickup or at the drive-in",
     value: 0.15, start: "2026-12-22", end: "2026-12-22", verified: false,
     source: "https://www.brandeating.com/p/current-menu-promotions.html"
-  },
-  {
-    id: "hardees-bogo-chicken-1216", item: "Second $3 Chicken Sandwich free with one bought", save: 3.0, chain: "Hardee's", cuisine: "chicken",
-    title: "12 Days of Savings: BOGO $3 Chicken Sandwich, Dec 16 only",
-    how: "Hardee's app, My Rewards. Order ahead for pickup",
-    value: 0.35, start: "2026-12-16", end: "2026-12-16", verified: false,
-    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
   },
   {
     id: "churchs-family-20-1218", item: "Full-price Family Meal, 20% off (up to $5)", save: 5.0, chain: "Church's Texas Chicken", cuisine: "chicken",
@@ -606,6 +585,41 @@ window.DEALS = [
     title: "Tuesdays: 20% off any CinnaPack, plus a $5 reward for a later order",
     how: "Cinnabon Rewards members, online or in the app for pickup. The $5 reward is good through Dec 31",
     value: 0.2, end: "2026-12-31", windows: [{ days: [2] }], verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
+  {
+    id: "bww-bogo-boneless-thu", item: "Second order of boneless wings free (equal or lesser value)", save: 10.0, chain: "Buffalo Wild Wings", cuisine: "chicken",
+    title: "Boneless Thursdays: buy one order of boneless wings, get one free",
+    how: "Buffalo Wild Wings app or website, order for takeout, or dine in. Not on third-party apps. One per customer, participating locations. No end date listed",
+    value: 0.5, windows: [{ days: [4] }], verified: false,
+    source: "https://www.chowhound.com/2132338/best-time-bogo-buffalo-wild-wings"
+  },
+  {
+    id: "bww-bogo50-trad-tue", item: "Second order of traditional bone-in wings, half off", save: 7.0, chain: "Buffalo Wild Wings", cuisine: "chicken",
+    title: "Tuesdays: buy traditional wings, get a second order half off",
+    how: "Buffalo Wild Wings app or website, order for takeout, or dine in. Not on third-party apps. One per customer, participating locations. No end date listed",
+    value: 0.3, windows: [{ days: [2] }], verified: false,
+    source: "https://www.chowhound.com/2132338/best-time-bogo-buffalo-wild-wings"
+  },
+  {
+    id: "dennys-grandslam-1220", item: "One Grand Slam, $3 off", save: 3.0, chain: "Denny's", cuisine: "sitdown",
+    title: "12 Days of Denny's: $3 off a Grand Slam, Dec 20 only",
+    how: "Denny's Rewards members (free). Check My Offers in the app; redeem in restaurant or on an online order for pickup",
+    value: 0.25, start: "2026-12-20", end: "2026-12-20", verified: false,
+    source: "https://daily.slickdeals.net/food/best-fast-food-deals-this-week/"
+  },
+  {
+    id: "huddle-699-breakfast", item: "MVP Sausage or MVP Chicken English Muffin Sandwich plus a drink for $6.99", save: 2.0, chain: "Huddle House", cuisine: "breakfast",
+    title: "$6.99 MVP English Muffin Sandwich and drink",
+    how: "Huddle House, dine in or takeout. Limited time, no end date listed",
+    value: 0.2, verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
+  {
+    id: "mcd-5-sausage-mcmuffin-meal", item: "Sausage McMuffin with Egg meal for $5", save: 2.5, chain: "McDonald's", cuisine: "breakfast",
+    title: "$5 Sausage McMuffin with Egg meal",
+    how: "McDonald's, breakfast hours, in store or app pickup. Limited time, no end date listed",
+    value: 0.25, windows: [{ days: [0, 1, 2, 3, 4, 5, 6], from: 5, to: 11 }], verified: false,
     source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
   },
   // ---- Signed-in app offers (Uber Eats pickup feed, item prices read from each store page). Refreshed daily at 7:34 AM ET. ----
