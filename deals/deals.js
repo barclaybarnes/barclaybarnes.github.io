@@ -4,7 +4,7 @@
 // value = old fallback (0 to 1), used at half weight only when save is missing.
 // windows: when the deal runs. days: 0=Sun..6=Sat. from/to: local hour (24h). No windows = any time.
 // verified: false when the terms came from a headline or summary and need checking in the app.
-window.DEALS_CHECKED = "2026-12-17";
+window.DEALS_CHECKED = "2026-12-18";
 window.DEALS = [
   {
     id: "shakeshack-sunday", item: "Chicken Shack, single ShackBurger or 6-piece chicken bites, up to $9.99", save: 8.5, chain: "Shake Shack", cuisine: "chicken",
@@ -331,7 +331,7 @@ window.DEALS = [
   {
     id: "smashburger-bogo50", item: "Second menu item, half off", save: 4.5, chain: "Smashburger", cuisine: "burgers",
     title: "Weekday afternoons: buy one item, get a second half off",
-    how: "Smashburger app, SmashRewards members, order for pickup. Weekdays 2 to 5 PM local, once a day, through Dec 31",
+    code: "SABOGO50", how: "Smashburger app, SmashRewards members, order for pickup. Weekdays 2 to 5 PM local, once a day, through Dec 31",
     value: 0.3, end: "2026-12-31", windows: [{ days: [1, 2, 3, 4, 5], from: 14, to: 17 }], verified: true,
     source: "https://sporked.com/article/every-fast-food-deal-this-week-11/"
   },
@@ -348,13 +348,6 @@ window.DEALS = [
     how: "Club Krystal members, Thursdays in December. Use the Krystal app and order for pickup, or scan in store",
     value: 0.35, start: "2026-12-01", end: "2026-12-31", windows: [{ days: [4] }], verified: false,
     source: "https://sporked.com/article/krystal-has-31-days-of-christmas-deals-this-year/"
-  },
-  {
-    id: "churchs-5off25-1211", item: "Whole order of $25+", save: 5.0, chain: "Church's Texas Chicken", cuisine: "chicken",
-    title: "$5 off a $25+ order, Dec 11 to 17",
-    how: "Church's Real Rewards members. Apply it in the app or online for pickup, or scan the QR code in store",
-    value: 0.2, start: "2026-12-11", end: "2026-12-17", verified: false,
-    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
   },
   {
     id: "krispykreme-sweater-1218", item: "One Original Glazed or Classic Assorted Ring doughnut", save: 1.8, chain: "Krispy Kreme", cuisine: "dessert",
@@ -397,13 +390,6 @@ window.DEALS = [
     how: "Hardee's app, My Rewards account. The deal changes daily, so the item varies",
     value: 0.25, start: "2026-12-13", end: "2026-12-24", verified: false,
     source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-  },
-  {
-    id: "dennys-12off25-1217", item: "Whole order of $25+, $12 off", save: 12.0, chain: "Denny's", cuisine: "sitdown",
-    title: "12 Days of Denny's: $12 off a $25+ order, Dec 17 only",
-    how: "Denny's Rewards members (free). Check My Offers in the app; redeem in restaurant or on an online order for pickup",
-    value: 0.45, start: "2026-12-17", end: "2026-12-17", verified: false,
-    source: "https://www.techlicious.com/blog/dennys-12-days-daily-rewards-deals-december-2026/"
   },
   {
     id: "pizzahut-3-pan-tue", item: "1-topping Personal Pan pizza for $3", save: 3.5, chain: "Pizza Hut", cuisine: "pizza",
@@ -452,13 +438,6 @@ window.DEALS = [
     title: "50% off a shake with $5+, weekday afternoons and weekends",
     how: "Potbelly, weekdays after 3 PM and all weekend through Dec 31. One per transaction. App pickup or in shop",
     value: 0.2, end: "2026-12-31", windows: [{ days: [1, 2, 3, 4, 5], from: 15, to: 24 }, { days: [0, 6] }], verified: false,
-    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-  },
-  {
-    id: "jasons-soup-1217", item: "Cup of soup (free with an entree)", save: 5.0, chain: "Jason's Deli", cuisine: "subs",
-    title: "Free soup with an entree, Dec 17 only",
-    how: "Jason's Deli Deli Dollars rewards, check the app. Order online for pickup or in store",
-    value: 0.3, start: "2026-12-17", end: "2026-12-17", verified: false,
     source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
   },
   {
@@ -539,13 +518,6 @@ window.DEALS = [
     source: "https://www.nerdwallet.com/finance/news/december-restaurant-deals"
   },
   {
-    id: "hardees-half-sides-1217", item: "Drinks, shakes and sides, half off", save: 2.0, chain: "Hardee's", cuisine: "burgers",
-    title: "12 Days of Savings: 50% off drinks, shakes and sides, Dec 17 only",
-    how: "Hardee's app, My Rewards. Order ahead for pickup",
-    value: 0.25, start: "2026-12-17", end: "2026-12-17", verified: false,
-    source: "https://dealsfinders.com/fastfood-coupons/"
-  },
-  {
     id: "hardees-tenders-1219", item: "3-piece chicken tenders (free with a $5+ purchase)", save: 5.0, chain: "Hardee's", cuisine: "chicken",
     title: "12 Days of Savings: free 3-piece tenders with $5+, Dec 19 only",
     how: "Hardee's app, My Rewards. Order ahead for pickup",
@@ -621,6 +593,20 @@ window.DEALS = [
     how: "McDonald's, breakfast hours, in store or app pickup. Limited time, no end date listed",
     value: 0.25, windows: [{ days: [0, 1, 2, 3, 4, 5, 6], from: 5, to: 11 }], verified: false,
     source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
+  {
+    id: "tacobell-quesarito-venmo", item: "Quesarito (free on a later $5+ order)", save: 5.5, chain: "Taco Bell", cuisine: "mexican",
+    title: "Free Quesarito: pay with Venmo in the app challenge, get one free on a later $5+ order",
+    how: "Taco Bell app, Rewards members. Join the in-app challenge and pay with Venmo between Dec 10 and Jan 6, then use the free Quesarito on a $5+ pickup order within 14 days",
+    value: 0.4, start: "2026-12-10", end: "2027-01-20", verified: false,
+    source: "https://dealsfinders.com/fastfood-coupons/"
+  },
+  {
+    id: "wendys-daves-single-half", item: "One Dave's Single, half off", save: 3.5, chain: "Wendy's", cuisine: "burgers",
+    title: "50% off a Dave's Single with code FOXBigNoon",
+    code: "FOXBigNoon", how: "Wendy's app, enter the code and order for pickup. No end date listed",
+    value: 0.3, verified: false,
+    source: "https://www.brandeating.com/p/current-menu-promotions.html"
   },
   // ---- Signed-in app offers (Uber Eats pickup feed, item prices read from each store page). Refreshed daily at 7:34 AM ET. ----
 ];
