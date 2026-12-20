@@ -4,7 +4,7 @@
 // value = old fallback (0 to 1), used at half weight only when save is missing.
 // windows: when the deal runs. days: 0=Sun..6=Sat. from/to: local hour (24h). No windows = any time.
 // verified: false when the terms came from a headline or summary and need checking in the app.
-window.DEALS_CHECKED = "2026-12-19";
+window.DEALS_CHECKED = "2026-12-20";
 window.DEALS = [
   {
     id: "shakeshack-sunday", item: "Chicken Shack, single ShackBurger or 6-piece chicken bites, up to $9.99", save: 8.5, chain: "Shake Shack", cuisine: "chicken",
@@ -364,13 +364,6 @@ window.DEALS = [
     source: "https://dealsfinders.com/fastfood-coupons/"
   },
   {
-    id: "csc-cozy-sat", item: "Small Quick Chick, free with a Large Quick Chick", save: 8.5, chain: "Chicken Salad Chick", cuisine: "chicken",
-    title: "Cozy Saturdays: free Small Quick Chick with a Large Quick Chick",
-    code: "COZY", how: "Chicken Salad Chick app or website, order for pickup. Saturdays Dec 12 and Dec 19 only, one per order",
-    value: 0.45, start: "2026-12-12", end: "2026-12-19", windows: [{ days: [6] }], verified: false,
-    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-  },
-  {
     id: "habit-charburger-2for1", item: "Second Charburger free with one bought", save: 5.5, chain: "Habit Burger", cuisine: "burgers",
     title: "2-for-1 Charburgers, Dec 16 to 22",
     how: "MyHabit Rewards members, in the Habit app or online for pickup, or in store",
@@ -497,13 +490,6 @@ window.DEALS = [
     source: "https://www.nerdwallet.com/finance/news/december-restaurant-deals"
   },
   {
-    id: "hardees-tenders-1219", item: "3-piece chicken tenders (free with a $5+ purchase)", save: 5.0, chain: "Hardee's", cuisine: "chicken",
-    title: "12 Days of Savings: free 3-piece tenders with $5+, Dec 19 only",
-    how: "Hardee's app, My Rewards. Order ahead for pickup",
-    value: 0.4, start: "2026-12-19", end: "2026-12-19", verified: false,
-    source: "https://dealsfinders.com/fastfood-coupons/"
-  },
-  {
     id: "hardees-2off10-1221", item: "Whole order of $10+, $2 off", save: 2.0, chain: "Hardee's", cuisine: "burgers",
     title: "12 Days of Savings: $2 off $10+, Dec 21 only",
     how: "Hardee's app, My Rewards. Order ahead for pickup",
@@ -588,13 +574,6 @@ window.DEALS = [
     source: "https://www.brandeating.com/p/current-menu-promotions.html"
   },
   {
-    id: "bk-chickenfries-1219", item: "12-piece Chicken Fries for $3", save: 3.5, chain: "Burger King", cuisine: "chicken",
-    title: "$3 12-piece Chicken Fries, Dec 19 only",
-    how: "Burger King app or website, Royal Perks members. Order ahead for pickup",
-    value: 0.35, start: "2026-12-19", end: "2026-12-19", verified: false,
-    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-  },
-  {
     id: "bk-hamburger-1222", item: "Hamburger (free with a $3+ purchase)", save: 2.0, chain: "Burger King", cuisine: "burgers",
     title: "Free hamburger with a $3+ purchase, Dec 22 only",
     how: "Burger King app or website, Royal Perks members. Order ahead for pickup",
@@ -642,6 +621,55 @@ window.DEALS = [
     code: "CHEER26", how: "Tropical Smoothie app or website, order ahead for pickup",
     value: 0.2, start: "2026-12-19", end: "2026-12-20", verified: false,
     source: "https://mealslash.com/deals/this-week"
+  },
+  {
+    id: "shakeshack-ourtreat", item: "Second Single ShackBurger free with one bought (up to $9.99)", save: 8.0, chain: "Shake Shack", cuisine: "burgers",
+    title: "BOGO Single ShackBurger through Dec 21",
+    code: "OURTREAT", how: "Shake Shack app, website or in Shack; order for pickup. Code is case-sensitive. One free Single per order. Not drive-thru or third-party apps",
+    value: 0.5, end: "2026-12-21", verified: true,
+    source: "https://www.techlicious.com/blog/shake-shack-holiday-free-shackburger-deal/"
+  },
+  {
+    id: "bk-cheeseburger-1220", item: "Cheeseburger (free with a $5+ purchase)", save: 2.0, chain: "Burger King", cuisine: "burgers",
+    title: "Free cheeseburger with a $5+ order, Dec 20 only",
+    how: "Burger King app or website, Royal Perks members, order ahead for pickup",
+    value: 0.2, start: "2026-12-20", end: "2026-12-20", verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
+  {
+    id: "bk-cookies-1224", item: "Two chocolate chip cookies for $1", save: 1.5, chain: "Burger King", cuisine: "dessert",
+    title: "2 chocolate chip cookies for $1, Dec 24 only",
+    how: "Burger King app or website, Royal Perks members, order ahead for pickup",
+    value: 0.15, start: "2026-12-24", end: "2026-12-24", verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
+  {
+    id: "jasons-drink-1221", item: "24 oz. fountain drink (free with any purchase)", save: 2.8, chain: "Jason's Deli", cuisine: "subs",
+    title: "Free 24 oz. drink with any purchase, Dec 21 only",
+    how: "Jason's Deli Deli Dollars members. Use in the app or online for pickup, or scan in store",
+    value: 0.2, start: "2026-12-21", end: "2026-12-21", verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
+  {
+    id: "habit-chicken-1223", item: "Grilled Chicken Sandwich (free with an $8+ order)", save: 8.0, chain: "Habit Burger", cuisine: "burgers",
+    title: "Free Grilled Chicken Sandwich with $8+, Dec 23 to 29",
+    how: "MyHabit Rewards members, Habit app, website or kiosk; order for pickup",
+    value: 0.45, start: "2026-12-23", end: "2026-12-29", verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
+  {
+    id: "panda-family-meal", item: "Family Meal: 3 large entrees and 2 large sides, from about $35", save: 10.0, chain: "Panda Express", cuisine: "asian",
+    title: "5-person Family Meal from about $35",
+    how: "Panda Express app or website, order for pickup. Price varies by store. No end date listed",
+    value: 0.3, verified: false,
+    source: "https://dealsfinders.com/fastfood-coupons/"
+  },
+  {
+    id: "panda-survey-entree", item: "Small a la carte entree (free with a two-entree plate)", save: 5.5, chain: "Panda Express", cuisine: "asian",
+    title: "Free small entree with a 2-entree plate, via receipt survey code",
+    how: "Take the survey on a Panda Express receipt for a code, then use it on your next order (in store or online pickup). One per receipt",
+    value: 0.35, verified: false,
+    source: "https://dealsfinders.com/fastfood-coupons/"
   },
   // ---- Signed-in app offers (Uber Eats pickup feed, item prices read from each store page). Refreshed daily at 7:34 AM ET. ----
 ];
