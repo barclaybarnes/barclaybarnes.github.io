@@ -4,7 +4,7 @@
 // value = old fallback (0 to 1), used at half weight only when save is missing.
 // windows: when the deal runs. days: 0=Sun..6=Sat. from/to: local hour (24h). No windows = any time.
 // verified: false when the terms came from a headline or summary and need checking in the app.
-window.DEALS_CHECKED = "2026-12-20";
+window.DEALS_CHECKED = "2026-12-21";
 window.DEALS = [
   {
     id: "shakeshack-sunday", item: "Chicken Shack, single ShackBurger or 6-piece chicken bites, up to $9.99", save: 8.5, chain: "Shake Shack", cuisine: "chicken",
@@ -539,13 +539,6 @@ window.DEALS = [
     source: "https://www.chowhound.com/2132338/best-time-bogo-buffalo-wild-wings"
   },
   {
-    id: "dennys-grandslam-1220", item: "One Grand Slam, $3 off", save: 3.0, chain: "Denny's", cuisine: "sitdown",
-    title: "12 Days of Denny's: $3 off a Grand Slam, Dec 20 only",
-    how: "Denny's Rewards members (free). Check My Offers in the app; redeem in restaurant or on an online order for pickup",
-    value: 0.25, start: "2026-12-20", end: "2026-12-20", verified: false,
-    source: "https://daily.slickdeals.net/food/best-fast-food-deals-this-week/"
-  },
-  {
     id: "huddle-699-breakfast", item: "MVP Sausage or MVP Chicken English Muffin Sandwich plus a drink for $6.99", save: 2.0, chain: "Huddle House", cuisine: "breakfast",
     title: "$6.99 MVP English Muffin Sandwich and drink",
     how: "Huddle House, dine in or takeout. Limited time, no end date listed",
@@ -616,25 +609,11 @@ window.DEALS = [
     source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
   },
   {
-    id: "tsc-cheer26", item: "Whole order of $10+, $2 off", save: 2.0, chain: "Tropical Smoothie", cuisine: "smoothie",
-    title: "$2 off a $10+ order with code CHEER26",
-    code: "CHEER26", how: "Tropical Smoothie app or website, order ahead for pickup",
-    value: 0.2, start: "2026-12-19", end: "2026-12-20", verified: false,
-    source: "https://mealslash.com/deals/this-week"
-  },
-  {
     id: "shakeshack-ourtreat", item: "Second Single ShackBurger free with one bought (up to $9.99)", save: 8.0, chain: "Shake Shack", cuisine: "burgers",
     title: "BOGO Single ShackBurger through Dec 21",
     code: "OURTREAT", how: "Shake Shack app, website or in Shack; order for pickup. Code is case-sensitive. One free Single per order. Not drive-thru or third-party apps",
     value: 0.5, end: "2026-12-21", verified: true,
     source: "https://www.techlicious.com/blog/shake-shack-holiday-free-shackburger-deal/"
-  },
-  {
-    id: "bk-cheeseburger-1220", item: "Cheeseburger (free with a $5+ purchase)", save: 2.0, chain: "Burger King", cuisine: "burgers",
-    title: "Free cheeseburger with a $5+ order, Dec 20 only",
-    how: "Burger King app or website, Royal Perks members, order ahead for pickup",
-    value: 0.2, start: "2026-12-20", end: "2026-12-20", verified: false,
-    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
   },
   {
     id: "bk-cookies-1224", item: "Two chocolate chip cookies for $1", save: 1.5, chain: "Burger King", cuisine: "dessert",
@@ -670,6 +649,20 @@ window.DEALS = [
     how: "Take the survey on a Panda Express receipt for a code, then use it on your next order (in store or online pickup). One per receipt",
     value: 0.35, verified: false,
     source: "https://dealsfinders.com/fastfood-coupons/"
+  },
+  {
+    id: "subway-b2g1-1222", item: "Third footlong free with two footlongs bought", save: 9.0, chain: "Subway", cuisine: "subs",
+    title: "Buy 2 footlongs, get 1 free, through Dec 22",
+    how: "Subway app or website, order for pickup. Terms seen only in a deal-site summary; check the Deals tab in the app",
+    value: 0.33, end: "2026-12-22", verified: false,
+    source: "https://www.mealslash.com/deals/this-week"
+  },
+  {
+    id: "qdoba-minibowl-10", item: "Mini Bowl Meal: mini bowl, chips and dip, and a fountain drink for $10", save: 3.0, chain: "Qdoba", cuisine: "mexican",
+    title: "$10 Mini Bowl Meal with chips, dip and drink",
+    how: "Qdoba app or website, order for pickup. Limited time, no end date listed",
+    value: 0.2, verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
   },
   // ---- Signed-in app offers (Uber Eats pickup feed, item prices read from each store page). Refreshed daily at 7:34 AM ET. ----
 ];
