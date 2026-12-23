@@ -4,7 +4,7 @@
 // value = old fallback (0 to 1), used at half weight only when save is missing.
 // windows: when the deal runs. days: 0=Sun..6=Sat. from/to: local hour (24h). No windows = any time.
 // verified: false when the terms came from a headline or summary and need checking in the app.
-window.DEALS_CHECKED = "2026-12-22";
+window.DEALS_CHECKED = "2026-12-23";
 window.DEALS = [
   {
     id: "shakeshack-sunday", item: "Chicken Shack, single ShackBurger or 6-piece chicken bites, up to $9.99", save: 8.5, chain: "Shake Shack", cuisine: "chicken",
@@ -324,7 +324,7 @@ window.DEALS = [
   {
     id: "wingstop-30for30", item: "30 classic bone-in wings for $30", save: 8.0, chain: "Wingstop", cuisine: "chicken",
     title: "30 wings for $30 on Thursdays and Sundays",
-    how: "Wingstop, Thursdays and Sundays through Jan 3. Whether it works on app or online carryout orders is not confirmed; ask in store",
+    how: "Wingstop, Thursdays and Sundays through Jan 3. Up to three flavors. Order in store, online or in the app for carryout",
     value: 0.35, end: "2027-01-03", windows: [{ days: [0, 4] }], verified: false,
     source: "https://dealsfinders.com/fastfood-coupons/"
   },
@@ -364,13 +364,6 @@ window.DEALS = [
     source: "https://dealsfinders.com/fastfood-coupons/"
   },
   {
-    id: "habit-charburger-2for1", item: "Second Charburger free with one bought", save: 5.5, chain: "Habit Burger", cuisine: "burgers",
-    title: "2-for-1 Charburgers, Dec 16 to 22",
-    how: "MyHabit Rewards members, in the Habit app or online for pickup, or in store",
-    value: 0.45, start: "2026-12-16", end: "2026-12-22", verified: false,
-    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-  },
-  {
     id: "hardees-12days", chain: "Hardee's", cuisine: "burgers",
     title: "12 Days of Made from Scratch Savings: a new reward each day, Dec 13 to 24",
     how: "Hardee's app, My Rewards account. The deal changes daily, so the item varies",
@@ -396,13 +389,6 @@ window.DEALS = [
     title: "$4.99 6-inch Sub of the Day",
     how: "Subway, in store or app pickup. The featured sub changes daily. No end date listed",
     value: 0.2, verified: false,
-    source: "https://www.brandeating.com/p/current-menu-promotions.html"
-  },
-  {
-    id: "sonic-corndog-1222", item: "Corn dog for 99 cents", save: 1.5, chain: "Sonic", cuisine: "burgers",
-    title: "99-cent corn dogs, Dec 22 only",
-    how: "Sonic, order ahead in the app for pickup or at the drive-in",
-    value: 0.15, start: "2026-12-22", end: "2026-12-22", verified: false,
     source: "https://www.brandeating.com/p/current-menu-promotions.html"
   },
   {
@@ -435,8 +421,8 @@ window.DEALS = [
   },
   {
     id: "chebahut-munchie-1224", item: "One Munchie side (free with a $10+ visit)", save: 3.5, chain: "Cheba Hut", cuisine: "subs",
-    title: "Free Munchie with a $10+ order, through Dec 24",
-    how: "Cheba Hut Munchie Mob rewards members, app order for pickup or in store",
+    title: "Free Munchie: visit with $10+ by Dec 24, redeem Dec 26 to Jan 8",
+    how: "Cheba Hut Munchie Mob rewards members. Spend $10+ through Dec 24; the reward arrives Dec 26 and is good through Jan 8",
     value: 0.25, end: "2026-12-24", verified: false,
     source: "https://www.mealslash.com/deals/this-week"
   },
@@ -473,13 +459,6 @@ window.DEALS = [
     title: "12 Days of Christmas: a free item each day at participating restaurants",
     how: "Run by local Chick-fil-A owners, so the item (waffle fries, brownie, biscuit, etc.) and dates vary by location. Check the Chick-fil-A app Rewards tab for your restaurant",
     value: 0.25, end: "2026-12-31", verified: false,
-    source: "https://www.nerdwallet.com/finance/news/december-restaurant-deals"
-  },
-  {
-    id: "tacobell-nachofries-1222", item: "Regular Nacho Fries for $1", save: 1.5, chain: "Taco Bell", cuisine: "mexican",
-    title: "$1 Nacho Fries for the first 20,000 Rewards members, Dec 22",
-    how: "Taco Bell app, Rewards members, order for pickup. Limited to 20,000 redemptions",
-    value: 0.15, start: "2026-12-22", end: "2026-12-22", verified: false,
     source: "https://www.nerdwallet.com/finance/news/december-restaurant-deals"
   },
   {
@@ -553,13 +532,6 @@ window.DEALS = [
     source: "https://www.brandeating.com/p/current-menu-promotions.html"
   },
   {
-    id: "bk-hamburger-1222", item: "Hamburger (free with a $3+ purchase)", save: 2.0, chain: "Burger King", cuisine: "burgers",
-    title: "Free hamburger with a $3+ purchase, Dec 22 only",
-    how: "Burger King app or website, Royal Perks members. Order ahead for pickup",
-    value: 0.2, start: "2026-12-22", end: "2026-12-22", verified: false,
-    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-  },
-  {
     id: "bk-frenchtoast-1223", item: "5-piece French Toast Sticks or large hash browns for $2", save: 1.5, chain: "Burger King", cuisine: "breakfast",
     title: "$2 French Toast Sticks or large hash browns, Dec 23 only",
     how: "Burger King app or website, Royal Perks members. Order ahead for pickup",
@@ -616,13 +588,6 @@ window.DEALS = [
     source: "https://dealsfinders.com/fastfood-coupons/"
   },
   {
-    id: "subway-b2g1-1222", item: "Third footlong free with two footlongs bought", save: 9.0, chain: "Subway", cuisine: "subs",
-    title: "Buy 2 footlongs, get 1 free, through Dec 22",
-    how: "Subway app or website, Sub Club members, order for pickup. Free sub is equal or lesser price, one use. Excludes Deli Faves, 5 Meat Italian and Big Hot Pastrami",
-    value: 0.33, end: "2026-12-22", verified: true,
-    source: "https://www.eatdrinkdeals.com/subway-deals-specials/"
-  },
-  {
     id: "qdoba-minibowl-10", item: "Mini Bowl Meal: mini bowl, chips and dip, and a fountain drink for $10", save: 3.0, chain: "Qdoba", cuisine: "mexican",
     title: "$10 Mini Bowl Meal with chips, dip and drink",
     how: "Qdoba app or website, order for pickup. Limited time, no end date listed",
@@ -676,13 +641,6 @@ window.DEALS = [
     title: "Buy a Big or Original sandwich, get an Original free, through Dec 23",
     how: "Potbelly Perks members, online for pickup or in shop. One per customer",
     value: 0.5, end: "2026-12-23", verified: false,
-    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-  },
-  {
-    id: "jasons-cookie-1222", item: "Second cookie free with one bought", save: 2.0, chain: "Jason's Deli", cuisine: "subs",
-    title: "BOGO cookie, Dec 22 only",
-    how: "Jason's Deli Deli Dollars members. Load it in the app and order ahead for pickup",
-    value: 0.15, start: "2026-12-22", end: "2026-12-22", verified: false,
     source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
   },
   {
@@ -782,6 +740,83 @@ window.DEALS = [
     how: "Club Krystal members, Krystal app pickup or scan in store, during breakfast hours",
     value: 0.25, end: "2026-12-31", windows: [{ days: [0, 1, 2, 3, 4, 5, 6], from: 5, to: 11 }], verified: false,
     source: "https://sporked.com/article/krystal-has-31-days-of-christmas-deals-this-year/"
+  },
+  {
+    id: "shakeshack-bogo-ourtreat", item: "Second Single ShackBurger free with one bought (up to $9.99)", save: 8.0, chain: "Shake Shack", cuisine: "burgers",
+    title: "BOGO Single ShackBurger with code OURTREAT, through Dec 31",
+    code: "OURTREAT", how: "Add two Single ShackBurgers in the app, on the website or at a kiosk, then enter the code. Not at the drive-thru or in third-party apps. Some older listings say it ended Dec 21",
+    value: 0.5, end: "2026-12-31", verified: true,
+    source: "https://www.qsrmagazine.com/news/shake-shack-offers-buy-one-get-one-free-shackburgers-through-december-31/"
+  },
+  {
+    id: "cava-pitachips-1228", item: "One order of pita chips", save: 2.0, chain: "CAVA", cuisine: "mediterranean",
+    title: "Free pita chips for selected CAVA Rewards accounts, through Dec 28",
+    how: "Targeted reward, so check your CAVA app. No purchase required, one per account",
+    value: 0.25, end: "2026-12-28", verified: false,
+    source: "https://www.hunt4freebies.com/daily-roundup-12-21-26/"
+  },
+  {
+    id: "arbys-bogo-1227", item: "Second sandwich free with one bought (not cheesesteaks or limited-time sandwiches)", save: 6.0, chain: "Arby's", cuisine: "burgers",
+    title: "BOGO sandwich for Rewards members, listed through Dec 27",
+    how: "Arby's app or website, Loaded Rewards members, order for pickup. Other listings say it ended Dec 20, so check the app first",
+    value: 0.5, end: "2026-12-27", verified: false,
+    source: "https://thefreebieguy.com/top-weekend-freebies-deals/"
+  },
+  {
+    id: "subway-fl699-wed", item: "One footlong for $6.99", save: 4.5, chain: "Subway", cuisine: "subs",
+    title: "$6.99 footlong on Wednesdays with code FL699",
+    code: "FL699", how: "Subway app or website, Sub Club members, order for pickup. Many stores turn this code off, so test it in your cart. No end date listed",
+    value: 0.35, windows: [{ days: [3] }], verified: false,
+    source: "https://thefreebieguy.com/cheap-wednesday-food-deals/"
+  },
+  {
+    id: "kfc-4off10", item: "Whole order of $10+", save: 4.0, chain: "KFC", cuisine: "chicken",
+    title: "$4 off a $10+ order for KFC Rewards members",
+    how: "KFC app or website, order for pickup. Redeem the offer before checkout, one per account. No end date listed",
+    value: 0.35, verified: false,
+    source: "https://dealsfinders.com/fastfood-coupons/"
+  },
+  {
+    id: "kfc-steak-wed", item: "Country Fried Steak Meal for $4.99", save: 3.0, chain: "KFC", cuisine: "chicken",
+    title: "$4.99 Country Fried Steak Meal on Wednesdays",
+    how: "KFC, participating locations. Check that your store has it before ordering pickup. No end date listed",
+    value: 0.3, windows: [{ days: [3] }], verified: false,
+    source: "https://thefreebieguy.com/cheap-wednesday-food-deals/"
+  },
+  {
+    id: "hardees-tue-tenders", item: "Second 3-piece chicken tenders free with one bought", save: 6.0, chain: "Hardee's", cuisine: "chicken",
+    title: "BOGO 3-piece chicken tenders on Tuesdays",
+    how: "Hardee's, Tuesdays. Check the app for pickup orders. No end date listed",
+    value: 0.45, windows: [{ days: [2] }], verified: false,
+    source: "https://thefreebieguy.com/cheap-tuesday-food-deals/"
+  },
+  {
+    id: "pizzahut-bighut-10", item: "Large pizza with up to 3 toppings for $10", save: 8.0, chain: "Pizza Hut", cuisine: "pizza",
+    title: "Big Hut Deal: $10 large 3-topping pizza",
+    how: "Pizza Hut app or website, choose carryout. Limited time, no end date listed",
+    value: 0.45, verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
+  {
+    id: "daves-peppermint-shake", item: "Small Top-Loaded Peppermint Oreo Shake (free with any purchase)", save: 5.0, chain: "Dave's Hot Chicken", cuisine: "dessert",
+    title: "Free small Peppermint Oreo Shake with any purchase",
+    how: "Dave's Hot Chicken app, rewards members, order for pickup. One listing says a $15+ order is needed, so check the app",
+    value: 0.35, end: "2027-01-03", verified: false,
+    source: "https://thefreebieguy.com/cheap-wednesday-food-deals/"
+  },
+  {
+    id: "lc-touchdown-15", item: "Whole order of $15+, 15% off (up to $5)", save: 2.5, chain: "Little Caesars", cuisine: "pizza",
+    title: "15% off $15+ with code TOUCHDOWN",
+    code: "TOUCHDOWN", how: "Little Caesars app or website, choose pickup. Through Feb 14",
+    value: 0.15, end: "2027-02-14", verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
+  {
+    id: "teriyakimadness-20off-1230", item: "Whole order, 20% off", save: 3.0, chain: "Teriyaki Madness", cuisine: "asian",
+    title: "20% off plus double points, Dec 30 to Jan 1",
+    how: "Teriyaki Madness app or website, Mad Rewards members, order for pickup",
+    value: 0.2, start: "2026-12-30", end: "2027-01-01", verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/new-years-restaurant-freebies"
   },
   // ---- Signed-in app offers (Uber Eats pickup feed, item prices read from each store page). Refreshed daily at 7:34 AM ET. ----
 ];
