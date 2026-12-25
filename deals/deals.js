@@ -4,7 +4,7 @@
 // value = old fallback (0 to 1), used at half weight only when save is missing.
 // windows: when the deal runs. days: 0=Sun..6=Sat. from/to: local hour (24h). No windows = any time.
 // verified: false when the terms came from a headline or summary and need checking in the app.
-window.DEALS_CHECKED = "2026-12-24";
+window.DEALS_CHECKED = "2026-12-25";
 window.DEALS = [
   {
     id: "shakeshack-sunday", item: "Chicken Shack, single ShackBurger or 6-piece chicken bites, up to $9.99", save: 8.5, chain: "Shake Shack", cuisine: "chicken",
@@ -135,9 +135,9 @@ window.DEALS = [
   {
     id: "dunkin-6meal", item: "Bacon, Egg & Cheese, hash browns and a medium coffee for $6", save: 3.0, chain: "Dunkin'", cuisine: "coffee",
     title: "$6 Meal Deal: Bacon, Egg & Cheese, hash browns and medium coffee",
-    how: "Dunkin' app or in store. Runs through Dec 29",
-    value: 0.3, end: "2026-12-29", verified: false,
-    source: "https://www.brandeating.com/p/current-menu-promotions.html"
+    how: "Dunkin' app or in store. Runs through Dec 31",
+    value: 0.3, end: "2026-12-31", verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
   },
   {
     id: "dunkin-wed-donut", item: "One classic donut (free with a full-price medium or larger drink)", save: 1.8, chain: "Dunkin'", cuisine: "coffee",
@@ -268,7 +268,7 @@ window.DEALS = [
   {
     id: "shakeshack-app-sides", item: "Fountain soda for $2, fries for $4, or a shake for $6 (not limited-time shakes)", save: 1.5, chain: "Shake Shack", cuisine: "burgers",
     title: "$2 sodas, $4 fries and $6 shakes on app or web orders",
-    how: "Shake Shack app or website, order for pickup. Participating Shacks. No end date listed",
+    how: "Shake Shack app or website, order for pickup. Participating Shacks. A newer listing shows $1 sodas, $3 fries and $5 shakes, so check the app. No end date listed",
     value: 0.15, verified: false,
     source: "https://www.brandeating.com/p/current-menu-promotions.html"
   },
@@ -350,13 +350,6 @@ window.DEALS = [
     source: "https://dealsfinders.com/fastfood-coupons/"
   },
   {
-    id: "hardees-12days", chain: "Hardee's", cuisine: "burgers",
-    title: "12 Days of Made from Scratch Savings: a new reward each day, Dec 13 to 24",
-    how: "Hardee's app, My Rewards account. The last day, Dec 24, is double Stars on any purchase, not a food discount",
-    value: 0.1, start: "2026-12-13", end: "2026-12-24", verified: false,
-    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-  },
-  {
     id: "pizzahut-3-pan-tue", item: "1-topping Personal Pan pizza for $3", save: 3.5, chain: "Pizza Hut", cuisine: "pizza",
     title: "$3 1-topping Personal Pan pizza on carryout Tuesdays",
     how: "Pizza Hut carryout orders on Tuesdays (app or website). No end date listed",
@@ -378,32 +371,11 @@ window.DEALS = [
     source: "https://www.brandeating.com/p/current-menu-promotions.html"
   },
   {
-    id: "churchs-family-20-1218", item: "Full-price Family Meal, 20% off (up to $5)", save: 5.0, chain: "Church's Texas Chicken", cuisine: "chicken",
-    title: "20% off Family Meals, Dec 18 to 24",
-    how: "Church's Real Rewards members. Apply it in the app or online for pickup, or scan in store",
-    value: 0.2, start: "2026-12-18", end: "2026-12-24", verified: false,
-    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-  },
-  {
     id: "potbelly-shakes-half", item: "One shake, half off (with a $5+ purchase)", save: 2.8, chain: "Potbelly", cuisine: "dessert",
     title: "50% off a shake with $5+, weekday afternoons and weekends",
     how: "Potbelly, weekdays after 3 PM and all weekend through Dec 31. One per transaction. App pickup or in shop",
     value: 0.2, end: "2026-12-31", windows: [{ days: [1, 2, 3, 4, 5], from: 15, to: 24 }, { days: [0, 6] }], verified: false,
     source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-  },
-  {
-    id: "freddys-bogo-custard-1218", item: "Second pint or quart of frozen custard free with one bought", save: 6.0, chain: "Freddy's", cuisine: "dessert",
-    title: "BOGO pints and quarts of frozen custard, Dec 18 to 24",
-    how: "Freddy's Rewards members, app order for pickup or in store",
-    value: 0.4, start: "2026-12-18", end: "2026-12-24", verified: false,
-    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-  },
-  {
-    id: "chebahut-munchie-1224", item: "One Munchie side (free with a $10+ visit)", save: 3.5, chain: "Cheba Hut", cuisine: "subs",
-    title: "Free Munchie: visit with $10+ by Dec 24, redeem Dec 26 to Jan 8",
-    how: "Cheba Hut Munchie Mob rewards members. Spend $10+ through Dec 24; the reward arrives Dec 26 and is good through Jan 8",
-    value: 0.25, end: "2026-12-24", verified: false,
-    source: "https://www.mealslash.com/deals/this-week"
   },
   {
     id: "zaxbys-bogo-boneless", item: "Second 10-count Boneless Wings Meal free with one bought", save: 11.0, chain: "Zaxby's", cuisine: "chicken",
@@ -439,13 +411,6 @@ window.DEALS = [
     how: "Run by local Chick-fil-A owners, so the item (waffle fries, brownie, biscuit, etc.) and dates vary by location. Check the Chick-fil-A app Rewards tab for your restaurant",
     value: 0.25, end: "2026-12-31", verified: false,
     source: "https://www.nerdwallet.com/finance/news/december-restaurant-deals"
-  },
-  {
-    id: "hardees-sausage-biscuit", item: "Sausage Biscuit (free with a $1+ purchase)", save: 2.5, chain: "Hardee's", cuisine: "breakfast",
-    title: "Free Sausage Biscuit with a $1+ order, through Dec 24",
-    how: "Hardee's app offer, order for pickup during breakfast hours. Terms come from a deal-list summary; check the app's Offers tab",
-    value: 0.3, end: "2026-12-24", windows: [{ days: [0, 1, 2, 3, 4, 5, 6], from: 5, to: 11 }], verified: false,
-    source: "https://www.mealslash.com/deals/this-week"
   },
   {
     id: "wingstop-bogo-10", item: "Second 10-piece wings free with one bought ($10+ order)", save: 13.0, chain: "Wingstop", cuisine: "chicken",
@@ -508,13 +473,6 @@ window.DEALS = [
     title: "Free small shake with a $15+ in-app order",
     how: "Dave's Hot Chicken app, Frequent Fryer members. Order ahead for pickup",
     value: 0.3, start: "2026-12-19", end: "2027-01-03", verified: false,
-    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-  },
-  {
-    id: "bk-cookies-1224", item: "Two chocolate chip cookies for $1", save: 1.5, chain: "Burger King", cuisine: "dessert",
-    title: "2 chocolate chip cookies for $1, Dec 24 only",
-    how: "Burger King app or website, Royal Perks members, order ahead for pickup",
-    value: 0.15, start: "2026-12-24", end: "2026-12-24", verified: false,
     source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
   },
   {
@@ -597,8 +555,8 @@ window.DEALS = [
   {
     id: "kfc-bogo-bowl", item: "Second Bowl Combo free (same as the one bought)", save: 8.0, chain: "KFC", cuisine: "chicken",
     title: "BOGO Bowl Combo for KFC Rewards members",
-    how: "KFC app or website, order for pickup. Redeem the offer before checkout. One per account, participating stores. No end date listed",
-    value: 0.5, verified: true,
+    how: "KFC app or website, order for pickup. Redeem the offer before checkout. One per account, participating stores. One listing says it ends Jan 3",
+    value: 0.5, end: "2027-01-03", verified: true,
     source: "https://www.eatdrinkdeals.com/kfc-coupons-deals-specials/"
   },
   {
@@ -613,13 +571,6 @@ window.DEALS = [
     title: "$6.99 Cheesy Garlic Pepperoni, 4 to 8 PM",
     how: "Little Caesars walk-in carryout, 4 to 8 PM at participating stores. Prices vary. Listed through Dec 27",
     value: 0.2, end: "2026-12-27", windows: [{ days: [0, 1, 2, 3, 4, 5, 6], from: 16, to: 20 }], verified: false,
-    source: "https://fastfoodbrief.com/deals/little-caesars"
-  },
-  {
-    id: "lc-christmas-1224", item: "Bundle: large Classic cheese or pepperoni pizza, Crazy Combo and a 2-liter for $13.99", save: 2.5, chain: "Little Caesars", cuisine: "pizza",
-    title: "$13.99 Christmas Classic Meal Deal, through Dec 24",
-    how: "Little Caesars, order for carryout. $13.99 to $14.99 by store, participating locations",
-    value: 0.2, end: "2026-12-24", verified: false,
     source: "https://fastfoodbrief.com/deals/little-caesars"
   },
   {
@@ -646,8 +597,8 @@ window.DEALS = [
   {
     id: "pizzahut-tripletreat", item: "Bundle: two medium 1-topping pizzas, 5 breadsticks and 10 cinnamon sticks for $21.99", save: 8.0, chain: "Pizza Hut", cuisine: "pizza",
     title: "$21.99 Holiday Triple Treat Box",
-    how: "Pizza Hut in store, online or in the app; choose carryout. Participating stores. Sources list the end as Dec 27 or 28",
-    value: 0.35, end: "2026-12-27", verified: false,
+    how: "Pizza Hut in store, online or in the app; choose carryout. Participating stores. Most sources list the end as Dec 28, one says Dec 27",
+    value: 0.35, end: "2026-12-28", verified: false,
     source: "https://fastfoodbrief.com/deals/pizza-hut"
   },
   {
@@ -930,6 +881,55 @@ window.DEALS = [
     value: 0.25, verified: false,
     source: "https://www.brandeating.com/p/current-menu-promotions.html"
   },
+  {
+    id: "wendys-penny-jbc-1230", item: "One Jr. Bacon Cheeseburger for $0.01", save: 3.5, chain: "Wendy's", cuisine: "burgers",
+    title: "1-cent Jr. Bacon Cheeseburger, Dec 30 only",
+    how: "Wendy's app or website, Rewards members, order for pickup. National Bacon Day offer; another purchase may be required, so check the app",
+    value: 0.4, start: "2026-12-30", end: "2026-12-30", verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
+  {
+    id: "tropical-score-2smoothie", item: "24 oz. smoothie for $2 (with a food item or Tropic Bowl)", save: 6.0, chain: "Tropical Smoothie", cuisine: "smoothie",
+    title: "$2 24 oz. smoothie with food on Sundays and Mondays, code SCORE",
+    code: "SCORE", how: "Tropical Smoothie app or website, order for pickup. Sundays and Mondays through Jan 11",
+    value: 0.4, end: "2027-01-11", windows: [{ days: [0, 1] }], verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
+  {
+    id: "kfc-bogo-macbowl", item: "Second Mac & Cheese Bowl Combo free with one bought", save: 8.0, chain: "KFC", cuisine: "chicken",
+    title: "BOGO Mac & Cheese Bowl Combo for KFC Rewards members",
+    how: "KFC app or website, order for pickup. Redeem the offer before checkout. Through Jan 31, participating stores",
+    value: 0.5, end: "2027-01-31", verified: false,
+    source: "https://thefreebieguy.com/new-years-freebies-deals/"
+  },
+  {
+    id: "kfc-tenders-box-5", item: "3-piece Original Recipe Tenders box for $5", save: 2.5, chain: "KFC", cuisine: "chicken",
+    title: "$5 three-piece Tenders box",
+    how: "KFC in store or app pickup. Prices vary by store. No end date listed",
+    value: 0.25, verified: false,
+    source: "https://thefreebieguy.com/new-years-freebies-deals/"
+  },
+  {
+    id: "tacobell-discovery-box-9", item: "Box: Birria Dipping Quesadilla, Beef Chalupa Supreme, chips and cheese, and a medium drink for $9", save: 5.0, chain: "Taco Bell", cuisine: "mexican",
+    title: "$9 Discovery Luxe Box",
+    how: "Taco Bell app or in store, order for pickup. Prices vary by store. Limited time, no end date listed",
+    value: 0.35, start: "2026-12-10", verified: false,
+    source: "https://www.eatdrinkdeals.com/taco-bell-coupons-freebies/"
+  },
+  {
+    id: "schlotzskys-bogo-pizza-wed", item: "Second pizza free with one bought (equal or lower price, not kid pizzas)", save: 9.0, chain: "Schlotzsky's", cuisine: "subs",
+    title: "BOGO pizza on Wednesdays",
+    how: "Schlotzsky's, Wednesdays. Some shops require the app, so check that it applies to your pickup order. No end date listed",
+    value: 0.5, windows: [{ days: [3] }], verified: false,
+    source: "https://thefreebieguy.com/cheap-wednesday-food-deals/"
+  },
+  {
+    id: "lamadeleine-12days-1226", chain: "La Madeleine", cuisine: "sitdown",
+    title: "12 Days After Christmas: a daily treat for rewards members, Dec 26 to Jan 6",
+    how: "Bonjour Rewards members. The treat changes daily and the items are not listed, so check the La Madeleine app and whether it works for pickup",
+    value: 0.25, start: "2026-12-26", end: "2027-01-06", verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
   // ---- Signed-in app offers (Uber Eats pickup feed, item prices read from each store page). Refreshed daily at 7:34 AM ET. ----
 ];
 
@@ -1004,7 +1004,8 @@ window.CHAINS = {
   "Insomnia Cookies": { re: /insomnia cookies/i, cuisine: "dessert" },
   "Baskin-Robbins": { re: /baskin[- ]robbins/i, cuisine: "dessert" },
   "Captain D's": { re: /captain d'?s/i, cuisine: "sitdown" },
-  "Checkers": { re: /^checkers\b/i, cuisine: "burgers" }
+  "Checkers": { re: /^checkers\b/i, cuisine: "burgers" },
+  "La Madeleine": { re: /la madeleine/i, cuisine: "sitdown" }
 };
 
 window.MED_RE = {
