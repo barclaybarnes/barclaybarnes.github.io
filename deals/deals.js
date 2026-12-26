@@ -4,7 +4,7 @@
 // value = old fallback (0 to 1), used at half weight only when save is missing.
 // windows: when the deal runs. days: 0=Sun..6=Sat. from/to: local hour (24h). No windows = any time.
 // verified: false when the terms came from a headline or summary and need checking in the app.
-window.DEALS_CHECKED = "2026-12-25";
+window.DEALS_CHECKED = "2026-12-26";
 window.DEALS = [
   {
     id: "shakeshack-sunday", item: "Chicken Shack, single ShackBurger or 6-piece chicken bites, up to $9.99", save: 8.5, chain: "Shake Shack", cuisine: "chicken",
@@ -930,6 +930,55 @@ window.DEALS = [
     value: 0.25, start: "2026-12-26", end: "2027-01-06", verified: false,
     source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
   },
+  {
+    id: "krispykreme-12dozen-1226", item: "One Original Glazed or Assorted Dozen for $12", save: 7.0, chain: "Krispy Kreme", cuisine: "dessert",
+    title: "$12 Original Glazed or Assorted Dozen, Dec 26 and 27",
+    code: "12", how: "In shop, drive-thru, or order online for pickup with code 12. Saturday and Sunday only",
+    value: 0.35, start: "2026-12-26", end: "2026-12-27", verified: true,
+    source: "https://www.krispykreme.com/offers/doughnut-deals"
+  },
+  {
+    id: "crumbl-12-sixpack", item: "6-pack of regular cookies, or 12 minis (Pink Sugar and Milk Chocolate Chip), for $12", save: 10.0, chain: "Crumbl", cuisine: "dessert",
+    title: "$12 six-pack of cookies or 12 minis, through Dec 31",
+    how: "Participating Crumbl shops. Listings do not say whether it works in the app, so check your store's app menu for pickup",
+    value: 0.45, start: "2026-12-04", end: "2026-12-31", verified: false,
+    source: "https://www.hercampus.com/life/crumbl-holiday-2026-deals-specials/"
+  },
+  {
+    id: "crackerbarrel-takehome-5", item: "One Take Home Meal for $5 with a regular entree ($6 at some locations)", save: 5.0, chain: "Cracker Barrel", cuisine: "sitdown",
+    title: "$5 Take Home Meal when you buy a regular entree",
+    how: "Add it to an online order for pickup, or to a dine-in order. While supplies last, no end date listed",
+    value: 0.35, verified: false,
+    source: "https://www.eatdrinkdeals.com/cracker-barrel-specials-menu/"
+  },
+  {
+    id: "wingstop-boneless-1699", item: "Bundle: 20 boneless wings, fries and 2 dips for $16.99", save: 7.0, chain: "Wingstop", cuisine: "chicken",
+    title: "$16.99 Boneless Meal Deal: 20 boneless wings, fries, 2 dips",
+    how: "Wingstop, order for carryout. No end date listed, so check the price at your store",
+    value: 0.35, verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
+  {
+    id: "dominos-perfect-combo", item: "Bundle: two medium 1-topping pizzas and two 16-piece Bread Bites for $19.99", save: 8.0, chain: "Domino's", cuisine: "pizza",
+    title: "$19.99 Perfect Combo: 2 medium pizzas and 2 Bread Bites",
+    how: "Domino's app or website, choose carryout. Prices can vary by store. No end date listed",
+    value: 0.35, verified: false,
+    source: "https://www.brandeating.com/p/current-menu-promotions.html"
+  },
+  {
+    id: "firehouse-daily-859", item: "The day's featured sub for $8.59 (changes by weekday)", save: 2.0, chain: "Firehouse Subs", cuisine: "subs",
+    title: "$8.59 sub of the day",
+    how: "Firehouse Subs, a different sub each weekday. Price varies by market, and app pickup is not confirmed. No end date listed",
+    value: 0.2, verified: false,
+    source: "https://www.findmecheapfood.com/chain-deals/firehouse-subs"
+  },
+  {
+    id: "bk-dblcheese-fries-599", item: "Double Cheeseburger and fries for $5.99", save: 2.0, chain: "Burger King", cuisine: "burgers",
+    title: "$5.99 Double Cheeseburger and fries",
+    how: "Burger King app or website offers page, order for pickup. Price may vary by store. No end date listed",
+    value: 0.2, verified: false,
+    source: "https://www.eatdrinkdeals.com/burgerking-menu/"
+  },
   // ---- Signed-in app offers (Uber Eats pickup feed, item prices read from each store page). Refreshed daily at 7:34 AM ET. ----
 ];
 
@@ -1005,7 +1054,8 @@ window.CHAINS = {
   "Baskin-Robbins": { re: /baskin[- ]robbins/i, cuisine: "dessert" },
   "Captain D's": { re: /captain d'?s/i, cuisine: "sitdown" },
   "Checkers": { re: /^checkers\b/i, cuisine: "burgers" },
-  "La Madeleine": { re: /la madeleine/i, cuisine: "sitdown" }
+  "La Madeleine": { re: /la madeleine/i, cuisine: "sitdown" },
+  "Cracker Barrel": { re: /cracker barrel/i, cuisine: "sitdown" }
 };
 
 window.MED_RE = {
