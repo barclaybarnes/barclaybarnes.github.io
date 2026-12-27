@@ -4,7 +4,7 @@
 // value = old fallback (0 to 1), used at half weight only when save is missing.
 // windows: when the deal runs. days: 0=Sun..6=Sat. from/to: local hour (24h). No windows = any time.
 // verified: false when the terms came from a headline or summary and need checking in the app.
-window.DEALS_CHECKED = "2026-12-26";
+window.DEALS_CHECKED = "2026-12-27";
 window.DEALS = [
   {
     id: "shakeshack-sunday", item: "Chicken Shack, single ShackBurger or 6-piece chicken bites, up to $9.99", save: 8.5, chain: "Shake Shack", cuisine: "chicken",
@@ -978,6 +978,174 @@ window.DEALS = [
     how: "Burger King app or website offers page, order for pickup. Price may vary by store. No end date listed",
     value: 0.2, verified: false,
     source: "https://www.eatdrinkdeals.com/burgerking-menu/"
+  },
+  {
+    id: "pita-mon-gyro", item: "Gyro or chicken gyro street pita with one side for $6", save: 6.0, chain: "PITA Mediterranean Street Food", cuisine: "mediterranean",
+    title: "Mondays: $6 gyro street pita with a side",
+    how: "PITA, dine in or takeout, order online or in store. Listed in a July 2026 Atlanta roundup, no end date, so confirm with your store",
+    value: 0.45, windows: [{ days: [1] }], verified: false,
+    source: "https://atlantafi.com/eat-cheap-foos-specials-atlanta/"
+  },
+  {
+    id: "pita-tue-falafel", item: "Falafel pita or falafel rice bowl for $6", save: 4.5, chain: "PITA Mediterranean Street Food", cuisine: "mediterranean",
+    title: "Tuesdays: $6 falafel pita or rice bowl",
+    how: "PITA, dine in or carry-out. From an undated older post, so call your store to confirm it still runs",
+    value: 0.35, windows: [{ days: [2] }], verified: false,
+    source: "https://www.disharoundtown.com/news/wrap-up-daily-specials-at-pita-mediterranean-street-food"
+  },
+  {
+    id: "pita-thu-ricebowl", item: "One rice bowl for $6 (steak or seafood $1 more)", save: 5.5, chain: "PITA Mediterranean Street Food", cuisine: "mediterranean",
+    title: "Thursdays: $6 rice bowl",
+    how: "PITA, dine in or carry-out. From an undated older post, so call your store to confirm it still runs",
+    value: 0.4, windows: [{ days: [4] }], verified: false,
+    source: "https://www.disharoundtown.com/news/wrap-up-daily-specials-at-pita-mediterranean-street-food"
+  },
+  {
+    id: "pita-fri-loadedfries", item: "Loaded fries for $6", save: 3.5, chain: "PITA Mediterranean Street Food", cuisine: "mediterranean",
+    title: "Fridays: $6 loaded fries",
+    how: "PITA, dine in or carry-out. From an undated older post, so call your store to confirm it still runs",
+    value: 0.3, windows: [{ days: [5] }], verified: false,
+    source: "https://www.disharoundtown.com/news/wrap-up-daily-specials-at-pita-mediterranean-street-food"
+  },
+  {
+    id: "olivegarden-takehome-6", item: "One Take Home entree for $6 with an entree: Fettuccine Alfredo, Five Cheese Ziti or Spaghetti with Meat Sauce", save: 9.0, chain: "Olive Garden", cuisine: "sitdown",
+    title: "$6 Take Home entree when you buy an entree",
+    how: "Add it to a To Go order online or in the restaurant, one per entree. No soup, salad or breadsticks with it. Price varies by location, no end date listed",
+    value: 0.45, verified: true,
+    source: "https://www.olivegarden.com/specials/take-home-offer"
+  },
+  {
+    id: "outback-joeyfree-mon", item: "One kids' Joey meal (free with an adult entree)", save: 7.0, chain: "Outback", cuisine: "sitdown",
+    title: "Mondays: free Joey kids' meal with an adult entree",
+    code: "JOEYFREE", how: "Outback app or website with the code, choose pickup. No end date listed",
+    value: 0.35, windows: [{ days: [1] }], verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-promo-codes"
+  },
+  {
+    id: "bojangles-tender-tue", item: "Second 3-piece tender combo free with one bought", save: 10.0, chain: "Bojangles", cuisine: "chicken",
+    title: "Tender Tuesday: BOGO 3-piece tender combo",
+    how: "Bojangles online orders only, Tuesdays. Choose pickup. Participating locations, no end date listed",
+    value: 0.5, windows: [{ days: [2] }], verified: false,
+    source: "https://dealsfinders.com/fastfood-coupons/"
+  },
+  {
+    id: "hardees-bogo-1-sandwich", item: "Second Hand-Breaded Chicken Sandwich for $1 (Original, Nashville Hot or BLT)", save: 5.5, chain: "Hardee's", cuisine: "chicken",
+    title: "Buy one Hand-Breaded Chicken Sandwich, get one for $1",
+    how: "Hardee's app or website, My Rewards members, order for pickup. One per user, not on third-party apps. No end date listed",
+    value: 0.45, verified: false,
+    source: "https://dealsfinders.com/fastfood-coupons/"
+  },
+  {
+    id: "hardees-wrappy-hour", item: "Hand-Breaded Tender Wraps for $1 each, up to 2", save: 4.0, chain: "Hardee's", cuisine: "chicken",
+    title: "WrAPPy Hour: $1 tender wraps, 2 to 5 PM",
+    how: "Hardee's app or website, order for pickup, 2 to 5 PM. One offer per user, not on third-party apps. No end date listed",
+    value: 0.4, windows: [{ days: [0, 1, 2, 3, 4, 5, 6], from: 14, to: 17 }], verified: false,
+    source: "https://dealsfinders.com/fastfood-coupons/"
+  },
+  {
+    id: "hardees-primerib-599", item: "One Prime Rib Single Angus Burger for $5.99", save: 3.0, chain: "Hardee's", cuisine: "burgers",
+    title: "$5.99 Prime Rib Single Angus Burger",
+    how: "Hardee's app only, My Rewards members, order for pickup. Limited time, no end date listed",
+    value: 0.3, verified: false,
+    source: "https://dealsfinders.com/fastfood-coupons/"
+  },
+  {
+    id: "hardees-1-drink", item: "Any-size soft drink or hand-crafted lemonade for $1, up to 4", save: 2.0, chain: "Hardee's", cuisine: "burgers",
+    title: "$1 any-size soft drink or lemonade",
+    how: "Hardee's app or website, My Rewards members, order for pickup. Not on third-party apps. No end date listed",
+    value: 0.2, verified: false,
+    source: "https://dealsfinders.com/fastfood-coupons/"
+  },
+  {
+    id: "kfc-20-weekday-bucket", item: "Bundle: 8 tenders, 2 large sides, 4 biscuits and 4 sauces for $20", save: 8.0, chain: "KFC", cuisine: "chicken",
+    title: "$20 Weekday Bucket: 8 tenders, 2 large sides, 4 biscuits",
+    how: "KFC in store or in the KFC app for pickup, weekdays. Not on third-party apps. No end date listed",
+    value: 0.35, windows: [{ days: [1, 2, 3, 4, 5] }], verified: false,
+    source: "https://fastfoodbrief.com/deals/kfc"
+  },
+  {
+    id: "kfc-holiday-family-1999", item: "Bundle: 10 pieces of chicken, large mashed potatoes with gravy and 4 biscuits for $19.99", save: 8.0, chain: "KFC", cuisine: "chicken",
+    title: "$19.99 Holiday Family Meal",
+    how: "KFC, participating locations, not on third-party apps. Listed for the December 2026 holiday season",
+    value: 0.35, end: "2026-12-31", verified: false,
+    source: "https://fastfoodbrief.com/deals/kfc"
+  },
+  {
+    id: "kfc-taste-4pc-10", item: "Meal: 4 pieces of chicken, 2 mashed potatoes with gravy and 2 biscuits for $10", save: 4.0, chain: "KFC", cuisine: "chicken",
+    title: "$10 Taste of KFC 4-piece meal",
+    how: "KFC app, website or in store, choose pickup. Local prices vary, no end date listed",
+    value: 0.3, verified: false,
+    source: "https://fastfoodbrief.com/deals/kfc"
+  },
+  {
+    id: "kfc-taste-2pc-499", item: "Meal: 2 pieces of chicken, mashed potatoes and a biscuit for $4.99", save: 3.0, chain: "KFC", cuisine: "chicken",
+    title: "$4.99 Taste of KFC 2-piece meal",
+    how: "KFC app, website or in store, choose pickup. Local prices vary, no end date listed",
+    value: 0.3, verified: false,
+    source: "https://dealsfinders.com/fastfood-coupons/"
+  },
+  {
+    id: "wingstop-70c-montue", item: "Boneless wings for $0.70 each", save: 5.0, chain: "Wingstop", cuisine: "chicken",
+    title: "Mondays and Tuesdays: 70-cent boneless wings",
+    how: "Wingstop in store, online or in the app, choose carryout. No end date listed. Savings assume 10 wings",
+    value: 0.35, windows: [{ days: [1, 2] }], verified: false,
+    source: "https://hip2save.com/deals/cheap-eats/"
+  },
+  {
+    id: "tacobell-enchilada-burrito-3", item: "One Chicken Enchilada Burrito for $3", save: 1.5, chain: "Taco Bell", cuisine: "mexican",
+    title: "$3 Chicken Enchilada Burrito",
+    how: "Taco Bell Luxe Value Menu. Limited time, no end date listed",
+    value: 0.15, verified: false,
+    source: "https://www.brandeating.com/2026/12/taco-bell-new-3-dollar-chicken-enchilada-burrito.html"
+  },
+  {
+    id: "tacobell-nachofries-challenge", item: "Regular Nacho Fries (free on a later $10+ order)", save: 2.7, chain: "Taco Bell", cuisine: "mexican",
+    title: "Order in the app by Dec 31, get free Nacho Fries on a later $10+ order",
+    how: "Taco Bell app, Rewards members. Join the in-app challenge and place any order by Dec 31. The reward arrives that night",
+    value: 0.2, start: "2026-12-10", end: "2026-12-31", verified: false,
+    source: "https://dealsfinders.com/fastfood-coupons/"
+  },
+  {
+    id: "jm-hot-italian-895", item: "One Regular Mike's Hot Italian sub for $8.95", save: 2.0, chain: "Jersey Mike's", cuisine: "subs",
+    title: "$8.95 Regular Mike's Hot Italian sub",
+    how: "Jersey Mike's, order for pickup. Limited time, no end date listed",
+    value: 0.2, verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
+  {
+    id: "wendys-daves-single-799", item: "Dave's Single combo for $7.99", save: 3.0, chain: "Wendy's", cuisine: "burgers",
+    title: "$7.99 Dave's Single Combo",
+    how: "Wendy's, limited time, participating locations. No end date listed",
+    value: 0.25, verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
+  {
+    id: "papajohns-sandwich-meal-999", item: "Oven-toasted sandwich and a 20 oz. Pepsi for $9.99", save: 2.0, chain: "Papa Johns", cuisine: "pizza",
+    title: "$9.99 oven-toasted sandwich meal",
+    how: "Papa Johns app or website, choose carryout. No end date listed",
+    value: 0.2, verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
+  {
+    id: "marcos-pepmag-1299", item: "Large Pepperoni Magnifico pizza for $12.99", save: 4.0, chain: "Marco's Pizza", cuisine: "pizza",
+    title: "$12.99 large Pepperoni Magnifico with code PEPMAG12",
+    code: "PEPMAG12", how: "Marco's website or app, choose carryout. Limited time, no end date listed",
+    value: 0.3, verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-promo-codes"
+  },
+  {
+    id: "marcos-xlny-1399", item: "XL New York-style pizza for $13.99", save: 4.0, chain: "Marco's Pizza", cuisine: "pizza",
+    title: "$13.99 XL New York-style pizza with code EGETNY",
+    code: "EGETNY", how: "Marco's website or app, choose carryout. Limited time, no end date listed",
+    value: 0.3, verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-promo-codes"
+  },
+  {
+    id: "lc-5off30", item: "Whole order of $30+", save: 5.0, chain: "Little Caesars", cuisine: "pizza",
+    title: "$5 off $30+ with code 5OFF30",
+    code: "5OFF30", how: "Little Caesars website or app, choose pickup; check the code applies to pickup. Participating stores, no end date listed",
+    value: 0.2, verified: false,
+    source: "https://fastfoodbrief.com/deals/promo-codes"
   },
   // ---- Signed-in app offers (Uber Eats pickup feed, item prices read from each store page). Refreshed daily at 7:34 AM ET. ----
 ];
