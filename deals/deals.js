@@ -4,7 +4,7 @@
 // value = old fallback (0 to 1), used at half weight only when save is missing.
 // windows: when the deal runs. days: 0=Sun..6=Sat. from/to: local hour (24h). No windows = any time.
 // verified: false when the terms came from a headline or summary and need checking in the app.
-window.DEALS_CHECKED = "2026-12-28";
+window.DEALS_CHECKED = "2026-12-29";
 window.DEALS = [
   {
     id: "subway-happyhour", item: "Second footlong, half off", save: 5.0, chain: "Subway", cuisine: "subs",
@@ -182,9 +182,9 @@ window.DEALS = [
     source: "https://dealsfinders.com/fastfood-coupons/"
   },
   {
-    id: "wendys-frosty-keytag", item: "Free Frosty each visit (after buying a $3 Frosty Key Tag)", save: 2.0, chain: "Wendy's", cuisine: "dessert",
-    title: "Frosty Key Tag: free Frosty with every visit through Jan 31",
-    how: "Buy the $3 Frosty Key Tag in store, then show it for one free Frosty per transaction",
+    id: "wendys-frosty-keytag", item: "Jr. Classic Frosty (free with any in-store purchase, after buying a $3 Frosty Key Tag)", save: 2.0, chain: "Wendy's", cuisine: "dessert",
+    title: "$3 Frosty Key Tag: free Jr. Frosty with each purchase through Dec 31, 2027",
+    how: "Buy the 2027 tag by Jan 31, then show it for one free Jr. Frosty per transaction. Participating stores",
     value: 0.2, end: "2027-01-31", verified: true,
     source: "https://sporked.com/article/every-fast-food-deal-this-week-10/"
   },
@@ -526,10 +526,10 @@ window.DEALS = [
   },
   {
     id: "firehouse-matchup", chain: "Firehouse Subs", cuisine: "subs",
-    title: "Holiday Match-Up game: chance at free food each day through Dec 31",
-    how: "Firehouse Subs Rewards game. The prize varies, and terms come from a one-line listing, so check the app",
-    value: 0.2, end: "2026-12-31", verified: false,
-    source: "https://thefreebieguy.com/cheap-monday-food-deals/"
+    title: "Holiday Match-Up game: win 100 to 1,000 bonus points a day through Dec 31",
+    how: "Firehouse Subs app, Rewards members, no purchase needed. Prizes are points, not food (a free cookie costs 4,000 points)",
+    value: 0.05, end: "2026-12-31", verified: false,
+    source: "https://thefreebieguy.com/firehouse-subs-deals-freebies/"
   },
   {
     id: "kfc-bogo-bowl", item: "Second Bowl Combo free (same as the one bought)", save: 8.0, chain: "KFC", cuisine: "chicken",
@@ -565,13 +565,6 @@ window.DEALS = [
     how: "Pizza Hut, Mondays. Order in the app or website and check the deal shows for carryout. No end date listed",
     value: 0.25, windows: [{ days: [1] }], verified: false,
     source: "https://www.brandeating.com/p/current-menu-promotions.html"
-  },
-  {
-    id: "pizzahut-tripletreat", item: "Bundle: two medium 1-topping pizzas, 5 breadsticks and 10 cinnamon sticks for $21.99", save: 8.0, chain: "Pizza Hut", cuisine: "pizza",
-    title: "$21.99 Holiday Triple Treat Box",
-    how: "Pizza Hut in store, online or in the app; choose carryout. Participating stores. Most sources list the end as Dec 28, one says Dec 27",
-    value: 0.35, end: "2026-12-28", verified: false,
-    source: "https://fastfoodbrief.com/deals/pizza-hut"
   },
   {
     id: "papajohns-large-899", item: "Large 1-topping pizza for $8.99", save: 7.0, chain: "Papa Johns", cuisine: "pizza",
@@ -614,13 +607,6 @@ window.DEALS = [
     code: "OURTREAT", how: "Add two Single ShackBurgers in the app, on the website or at a kiosk, then enter the code. Not at the drive-thru or in third-party apps. Some older listings say it ended Dec 21",
     value: 0.5, end: "2026-12-31", verified: true,
     source: "https://www.qsrmagazine.com/news/shake-shack-offers-buy-one-get-one-free-shackburgers-through-december-31/"
-  },
-  {
-    id: "cava-pitachips-1228", item: "One order of pita chips", save: 2.0, chain: "CAVA", cuisine: "mediterranean",
-    title: "Free pita chips for selected CAVA Rewards accounts, through Dec 28",
-    how: "Targeted reward, so check your CAVA app. No purchase required, one per account",
-    value: 0.25, end: "2026-12-28", verified: false,
-    source: "https://www.hunt4freebies.com/daily-roundup-12-21-26/"
   },
   {
     id: "subway-fl699-wed", item: "One footlong for $6.99", save: 4.5, chain: "Subway", cuisine: "subs",
@@ -828,9 +814,9 @@ window.DEALS = [
   {
     id: "wendys-penny-jbc-1230", item: "One Jr. Bacon Cheeseburger for $0.01", save: 3.5, chain: "Wendy's", cuisine: "burgers",
     title: "1-cent Jr. Bacon Cheeseburger, Dec 30 only",
-    how: "Wendy's app or website, Rewards members, order for pickup. National Bacon Day offer; a purchase is required",
-    value: 0.4, start: "2026-12-30", end: "2026-12-30", verified: false,
-    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+    how: "Wendy's app or website, Rewards members, order for pickup. National Bacon Day offer. You must buy another item, such as fries, a drink or a Frosty. Participating stores",
+    value: 0.4, start: "2026-12-30", end: "2026-12-30", verified: true,
+    source: "https://sporked.com/article/wendys-penny-bacon-cheeseburger/"
   },
   {
     id: "tropical-score-2smoothie", item: "24 oz. smoothie for $2 (with a food item or Tropic Bowl)", save: 6.0, chain: "Tropical Smoothie", cuisine: "smoothie",
@@ -1168,6 +1154,62 @@ window.DEALS = [
     value: 0.2, start: "2027-01-08", end: "2027-01-14", verified: true,
     source: "https://dealhurryup.com/deal-news/1405/dunkin-rewards-members-get-free-3-count-munchkins-january-8-to-14.html"
   },
+  {
+    id: "tacobell-crunchwrap-1229", item: "One Crunchwrap Supreme (chicken, beef or black bean) for $1", save: 4.8, chain: "Taco Bell", cuisine: "mexican",
+    title: "$1 Crunchwrap Supreme, today only from 5 PM",
+    how: "Taco Bell app, Rewards members. Rewards, then Tuesday Drops, at 5 PM Eastern on Dec 29. Only 20,000 available, so claim right at 5 and order for pickup the same night. Listings do not spell out pickup terms",
+    value: 0.45, start: "2026-12-29", end: "2026-12-29", windows: [{ days: [2], from: 17, to: 24 }], verified: true,
+    source: "https://sporked.com/article/taco-bell-crunchwrap-dollar-offer/"
+  },
+  {
+    id: "tazikis-feast4", item: "Family Feast for 4: grilled chicken, a salad, a side, and pita or pita chips, from $46.39", save: 8.0, chain: "Taziki's", cuisine: "mediterranean",
+    title: "Family Feast for 4 from $46.39 (about $11.60 a person)",
+    how: "Order online for pickup, any day. This is a regular bundle price, not a sale, and the savings are a guess against buying four separate meals. Price checked Dec 23 at the Toco Hills store",
+    value: 0.2, verified: false,
+    source: "https://familymealmap.com/georgia/atlanta/tazikis/"
+  },
+  {
+    id: "smashburger-10reward-1228", item: "$10 reward for a January order (after spending $25+ in one purchase)", save: 10.0, chain: "Smashburger", cuisine: "burgers",
+    title: "Spend $25+ by Dec 31, get a $10 reward on Jan 1",
+    how: "SmashRewards members, one per account. Order for pickup while signed in. The reward arrives Jan 1 and is good through Jan 31",
+    value: 0.35, start: "2026-12-28", end: "2026-12-31", verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/new-years-restaurant-freebies"
+  },
+  {
+    id: "shakeshack-truffle", item: "Side of truffle sauce (free with another item)", save: 1.5, chain: "Shake Shack", cuisine: "burgers",
+    title: "Free side of truffle sauce with code TRUFFLE, through Dec 31",
+    code: "TRUFFLE", how: "Shake Shack app, website or kiosk, order for pickup. One per order",
+    value: 0.1, start: "2026-12-22", end: "2026-12-31", verified: false,
+    source: "https://dealsfinders.com/fastfood-coupons/"
+  },
+  {
+    id: "marcos-3off-specialty", item: "One specialty pizza, $3 off", save: 3.0, chain: "Marco's Pizza", cuisine: "pizza",
+    title: "$3 off any specialty pizza with code ESP3OFF",
+    code: "ESP3OFF", how: "Marco's website, choose carryout. Limited time, no end date listed",
+    value: 0.2, verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
+  {
+    id: "starbucks-mod-monday", item: "One drink add-on, such as a syrup (free with a handcrafted drink)", save: 0.9, chain: "Starbucks", cuisine: "coffee",
+    title: "Free Mod Monday: one free drink customization",
+    how: "Starbucks Rewards members, order a handcrafted drink in the app for pickup. Listings disagree on whether it is every Monday or one Monday a month, so check the app",
+    value: 0.1, windows: [{ days: [1] }], verified: false,
+    source: "https://dealsfinders.com/starbucks-rewards-monday-perks-free-customization/"
+  },
+  {
+    id: "sonic-199-menu", item: "One Jr. Bacon Cheeseburger, Crispy Tender Wrap, soft serve cup or small root beer float for $1.99", save: 1.5, chain: "Sonic", cuisine: "burgers",
+    title: "$1.99 menu, all day",
+    how: "Sonic app or website, order ahead for pickup, or at the drive-in. No end date listed",
+    value: 0.2, verified: false,
+    source: "https://www.eatdrinkdeals.com/sonic-specials-sonic-coupons/"
+  },
+  {
+    id: "kfc-gobucket-349", item: "Go Bucket: 4 nuggets, 2 wings or 1 tender, plus fries or wedges, from $3.49", save: 2.0, chain: "KFC", cuisine: "chicken",
+    title: "Go Buckets from $3.49",
+    how: "KFC in store or app pickup. Prices vary by store, while supplies last. No end date listed",
+    value: 0.25, verified: false,
+    source: "https://www.eatdrinkdeals.com/kfc-coupons-deals-specials/"
+  },
   // ---- Signed-in app offers (Uber Eats pickup feed, item prices read from each store page). Refreshed daily at 7:34 AM ET. ----
 ];
 
@@ -1244,7 +1286,8 @@ window.CHAINS = {
   "Captain D's": { re: /captain d'?s/i, cuisine: "sitdown" },
   "Checkers": { re: /^checkers\b/i, cuisine: "burgers" },
   "La Madeleine": { re: /la madeleine/i, cuisine: "sitdown" },
-  "Cracker Barrel": { re: /cracker barrel/i, cuisine: "sitdown" }
+  "Cracker Barrel": { re: /cracker barrel/i, cuisine: "sitdown" },
+  "Taziki's": { re: /^taziki/i, cuisine: "mediterranean" }
 };
 
 window.MED_RE = {
