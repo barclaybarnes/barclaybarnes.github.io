@@ -4,7 +4,7 @@
 // value = old fallback (0 to 1), used at half weight only when save is missing.
 // windows: when the deal runs. days: 0=Sun..6=Sat. from/to: local hour (24h). No windows = any time.
 // verified: false when the terms came from a headline or summary and need checking in the app.
-window.DEALS_CHECKED = "2026-12-29";
+window.DEALS_CHECKED = "2026-12-30";
 window.DEALS = [
   {
     id: "subway-happyhour", item: "Second footlong, half off", save: 5.0, chain: "Subway", cuisine: "subs",
@@ -238,13 +238,6 @@ window.DEALS = [
     source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
   },
   {
-    id: "sonic-tue-cheeseburger", item: "Single-patty cheeseburger, half off", save: 2.5, chain: "Sonic", cuisine: "burgers",
-    title: "Half-price single-patty cheeseburgers on Tuesdays after 5 PM",
-    how: "Sonic app or website, order ahead for pickup. Tuesdays after 5 PM through Dec 29. Check the app's Offers tab",
-    value: 0.3, end: "2026-12-29", windows: [{ days: [2], from: 17, to: 24 }], verified: false,
-    source: "https://dealseek.com/shopping-guides/december-food-deals-and-freebies"
-  },
-  {
     id: "sonic-half-drinks", item: "Drinks and slushes, half off", save: 1.5, chain: "Sonic", cuisine: "burgers",
     title: "Half-price drinks and slushes every day",
     how: "Sonic app, Rewards members, order ahead for pickup. Daily through Jan 4",
@@ -459,13 +452,6 @@ window.DEALS = [
     title: "Free small shake with a $15+ in-app order",
     how: "Dave's Hot Chicken app, Frequent Fryer members. Order ahead for pickup",
     value: 0.3, start: "2026-12-19", end: "2027-01-03", verified: false,
-    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-  },
-  {
-    id: "habit-chicken-1223", item: "Grilled Chicken Sandwich (free with an $8+ order)", save: 8.0, chain: "Habit Burger", cuisine: "burgers",
-    title: "Free Grilled Chicken Sandwich with $8+, Dec 23 to 29",
-    how: "MyHabit Rewards members, Habit app, website or kiosk; order for pickup",
-    value: 0.45, start: "2026-12-23", end: "2026-12-29", verified: false,
     source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
   },
   {
@@ -1155,13 +1141,6 @@ window.DEALS = [
     source: "https://dealhurryup.com/deal-news/1405/dunkin-rewards-members-get-free-3-count-munchkins-january-8-to-14.html"
   },
   {
-    id: "tacobell-crunchwrap-1229", item: "One Crunchwrap Supreme (chicken, beef or black bean) for $1", save: 4.8, chain: "Taco Bell", cuisine: "mexican",
-    title: "$1 Crunchwrap Supreme, today only from 5 PM",
-    how: "Taco Bell app, Rewards members. Rewards, then Tuesday Drops, at 5 PM Eastern on Dec 29. Only 20,000 available, so claim right at 5 and order for pickup the same night. Listings do not spell out pickup terms",
-    value: 0.45, start: "2026-12-29", end: "2026-12-29", windows: [{ days: [2], from: 17, to: 24 }], verified: true,
-    source: "https://sporked.com/article/taco-bell-crunchwrap-dollar-offer/"
-  },
-  {
     id: "tazikis-feast4", item: "Family Feast for 4: grilled chicken, a salad, a side, and pita or pita chips, from $46.39", save: 8.0, chain: "Taziki's", cuisine: "mediterranean",
     title: "Family Feast for 4 from $46.39 (about $11.60 a person)",
     how: "Order online for pickup, any day. This is a regular bundle price, not a sale, and the savings are a guess against buying four separate meals. Price checked Dec 23 at the Toco Hills store",
@@ -1209,6 +1188,118 @@ window.DEALS = [
     how: "KFC in store or app pickup. Prices vary by store, while supplies last. No end date listed",
     value: 0.25, verified: false,
     source: "https://www.eatdrinkdeals.com/kfc-coupons-deals-specials/"
+  },
+  {
+    id: "moes-cheesecake26", item: "Cheesecake Chimichanga (free with any purchase)", save: 4.0, chain: "Moe's", cuisine: "mexican",
+    title: "Free Cheesecake Chimichanga with any purchase, through Dec 31",
+    code: "CHEESECAKE26", how: "Moe's app or website, enter the code and order for pickup. Not on third-party delivery apps. Participating locations",
+    value: 0.3, end: "2026-12-31", verified: true,
+    source: "https://www.moes.com/offers"
+  },
+  {
+    id: "moes-churro26", item: "Churro Fries (free with any purchase)", save: 4.0, chain: "Moe's", cuisine: "mexican",
+    title: "Free Churro Fries with any purchase, through Dec 31",
+    code: "CHURRO26", how: "Moe's app or website, enter the code and order for pickup. Not on third-party delivery apps. Participating locations",
+    value: 0.3, end: "2026-12-31", verified: true,
+    source: "https://www.moes.com/offers"
+  },
+  {
+    id: "moes-fries26", item: "Loaded Fries for $5.99", save: 3.0, chain: "Moe's", cuisine: "mexican",
+    title: "$5.99 Loaded Fries with code FRIES26, through Dec 31",
+    code: "FRIES26", how: "Moe's app or website, enter the code and order for pickup. Participating locations",
+    value: 0.25, end: "2026-12-31", verified: true,
+    source: "https://www.moes.com/offers"
+  },
+  {
+    id: "moes-tmobile-0112", item: "One burrito or bowl for $6 (up to two per order; not Homewrecker, Moe Protein or Value Meals)", save: 5.0, chain: "Moe's", cuisine: "mexican",
+    title: "$6 burrito or bowl for T-Mobile customers, Jan 12 to 15",
+    how: "T-Mobile customers only: claim it in T-Mobile Tuesdays, then order from Moe's for pickup by Jan 15. Participating locations",
+    value: 0.4, start: "2027-01-12", end: "2027-01-15", verified: true,
+    source: "https://www.moes.com/offers"
+  },
+  {
+    id: "whataburger-spicychicken-1230", item: "Spicy Chicken Sandwich (free with a medium fries and medium drink)", save: 6.5, chain: "Whataburger", cuisine: "burgers",
+    title: "Free Spicy Chicken Sandwich with medium fries and drink, ends Dec 30",
+    how: "Whataburger Rewards members. Check that the offer is in your account, then order in the app or online for pickup",
+    value: 0.45, end: "2026-12-30", verified: false,
+    source: "https://dealsfinders.com/free-spicy-chicken-sandwich-whataburger-20261230/"
+  },
+  {
+    id: "whataburger-more-for-4", item: "One Jr. sandwich for $4 (Bacon & Cheese Whataburger Jr., Patty Melt Jr., or Honey BBQ or Buffalo Ranch Chicken Strip Jr.)", save: 1.5, chain: "Whataburger", cuisine: "burgers",
+    title: "More for $4 menu, add small fries and a drink for $3",
+    how: "Whataburger app or website, order for pickup, or in store. Prices vary by location. No end date listed",
+    value: 0.2, verified: false,
+    source: "https://www.eatdrinkdeals.com/whataburger-specials-deals/"
+  },
+  {
+    id: "mcalisters-2off", item: "Whole order, $2 off", save: 2.0, chain: "McAlister's Deli", cuisine: "subs",
+    title: "$2 off your order for McAlister's Rewards members, through Jan 3",
+    how: "McAlister's app or website, apply the End of Year Gift reward at checkout and choose pickup. One per member. Not on catering or third-party delivery",
+    value: 0.15, end: "2027-01-03", verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/new-years-restaurant-freebies"
+  },
+  {
+    id: "insomnia-free-cookie", item: "One Classic Cookie", save: 3.0, chain: "Insomnia Cookies", cuisine: "dessert",
+    title: "Free Classic Cookie, through New Year's Eve night",
+    how: "In store or with an online pickup order. Ends Jan 1 at 6 AM. The listing does not say whether a purchase is needed",
+    value: 0.3, end: "2026-12-31", verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/new-years-restaurant-freebies"
+  },
+  {
+    id: "insomnia-partypack", item: "Six Classic Cookies (free when you buy 24)", save: 15.0, chain: "Insomnia Cookies", cuisine: "dessert",
+    title: "New Year Party Pack: buy 24 Classic Cookies, get 6 free",
+    how: "Insomnia Cookies app or website, choose pickup. Only worth it for a group, since you buy 24 first. Ends Jan 31 at 6 AM",
+    value: 0.2, end: "2027-01-30", verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/new-years-restaurant-freebies"
+  },
+  {
+    id: "wingstop-flavor-lineup", item: "Bundle: 24 boneless wings, or 10 tenders, or 10 boneless wings and 6 tenders, plus large fries and ranch, for $24.99", save: 6.0, chain: "Wingstop", cuisine: "chicken",
+    title: "$24.99 Flavor Lineup bundles",
+    how: "Wingstop app or website, order for carryout. No end date listed",
+    value: 0.25, verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
+  {
+    id: "jm-turkeybaconranch-995", item: "One Regular Grilled Turkey Bacon Ranch sub for $9.95", save: 2.0, chain: "Jersey Mike's", cuisine: "subs",
+    title: "$9.95 Regular Grilled Turkey Bacon Ranch sub",
+    how: "Jersey Mike's, order for pickup. Participating locations. Limited time, no end date listed",
+    value: 0.2, verified: false,
+    source: "https://www.brandeating.com/2026/12/jersey-mikes-new-grilled-turkey-bacon-ranch-sub.html"
+  },
+  {
+    id: "bk-whopper-two-1799", item: "Whopper Meal for Two for $17.99", save: 5.0, chain: "Burger King", cuisine: "burgers",
+    title: "$17.99 Whopper Meal for Two",
+    how: "Burger King app or website, Offers page, order for pickup. Varies by store. No end date listed",
+    value: 0.25, verified: false,
+    source: "https://www.eatdrinkdeals.com/burgerking-menu/"
+  },
+  {
+    id: "bk-biscuit-hash-4", item: "Biscuit and hash browns for $4", save: 2.0, chain: "Burger King", cuisine: "breakfast",
+    title: "$4 biscuit and hash browns at breakfast",
+    how: "Burger King app or website, Offers page, order for pickup during breakfast hours. Varies by store. No end date listed",
+    value: 0.2, windows: [{ days: [0, 1, 2, 3, 4, 5, 6], from: 5, to: 11 }], verified: false,
+    source: "https://www.eatdrinkdeals.com/burgerking-menu/"
+  },
+  {
+    id: "wendys-breakfast-2for3", item: "Two Breakfast Biggie Bundle items for $3", save: 2.0, chain: "Wendy's", cuisine: "breakfast",
+    title: "2 for $3 Breakfast Biggie Bundles",
+    how: "Wendy's app or in store, order for pickup during breakfast hours. No end date listed",
+    value: 0.25, windows: [{ days: [0, 1, 2, 3, 4, 5, 6], from: 5, to: 11 }], verified: false,
+    source: "https://www.brandeating.com/p/current-menu-promotions.html"
+  },
+  {
+    id: "tacobell-luxe-0107", item: "One Crunchwrap Dipper for $1.79, Chicken Crunchadilla for $1.99 or Crispy Chicken Rollup for $2.29", save: 1.0, chain: "Taco Bell", cuisine: "mexican",
+    title: "New Luxe Value Menu items from $1.79, starting Jan 7",
+    how: "Taco Bell app or in store, order for pickup. Participating locations. No end date listed",
+    value: 0.15, start: "2027-01-07", verified: true,
+    source: "https://www.nrn.com/quick-service/taco-bell-will-kick-off-2027-with-new-3-luxe-value-offerings"
+  },
+  {
+    id: "dunkin-protein-0106", item: "Protein Dairy add-in for a drink (up to $1 off)", save: 1.0, chain: "Dunkin'", cuisine: "coffee",
+    title: "Free Protein Dairy add-in, Jan 6 to 12",
+    how: "Dunkin' app, Rewards members, order ahead for pickup. Activate the offer first",
+    value: 0.1, start: "2027-01-06", end: "2027-01-12", verified: false,
+    source: "https://www.eatdrinkdeals.com/dunkin-donuts-coupon-dunkin-menu/"
   },
   // ---- Signed-in app offers (Uber Eats pickup feed, item prices read from each store page). Refreshed daily at 7:34 AM ET. ----
 ];
@@ -1287,7 +1378,9 @@ window.CHAINS = {
   "Checkers": { re: /^checkers\b/i, cuisine: "burgers" },
   "La Madeleine": { re: /la madeleine/i, cuisine: "sitdown" },
   "Cracker Barrel": { re: /cracker barrel/i, cuisine: "sitdown" },
-  "Taziki's": { re: /^taziki/i, cuisine: "mediterranean" }
+  "Taziki's": { re: /^taziki/i, cuisine: "mediterranean" },
+  "Whataburger": { re: /whataburger/i, cuisine: "burgers" },
+  "McAlister's Deli": { re: /mcalister'?s/i, cuisine: "subs" }
 };
 
 window.MED_RE = {
