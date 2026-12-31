@@ -4,7 +4,7 @@
 // value = old fallback (0 to 1), used at half weight only when save is missing.
 // windows: when the deal runs. days: 0=Sun..6=Sat. from/to: local hour (24h). No windows = any time.
 // verified: false when the terms came from a headline or summary and need checking in the app.
-window.DEALS_CHECKED = "2026-12-30";
+window.DEALS_CHECKED = "2026-12-31";
 window.DEALS = [
   {
     id: "subway-happyhour", item: "Second footlong, half off", save: 5.0, chain: "Subway", cuisine: "subs",
@@ -362,13 +362,6 @@ window.DEALS = [
     how: "Zaxby's app offer, order for pickup. Check the Offers tab, it may rotate. Listed through Feb 28",
     value: 0.5, end: "2027-02-28", verified: false,
     source: "https://dealsfinders.com/fastfood-coupons/"
-  },
-  {
-    id: "churchs-biscuits-1224", item: "Three Honey-Butter Biscuits (free with a $10+ purchase)", save: 3.5, chain: "Church's Texas Chicken", cuisine: "chicken",
-    title: "3 free Honey-Butter Biscuits with $10+, Dec 24 to 30",
-    how: "Church's Real Rewards members. Apply it in the app or online for pickup, or scan in store",
-    value: 0.25, start: "2026-12-24", end: "2026-12-30", verified: false,
-    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
   },
   {
     id: "bww-20boneless-1799", item: "Bundle: 20 boneless wings, large fries and 4 dips for $17.99", save: 7.0, chain: "Buffalo Wild Wings", cuisine: "chicken",
@@ -798,13 +791,6 @@ window.DEALS = [
     source: "https://www.brandeating.com/p/current-menu-promotions.html"
   },
   {
-    id: "wendys-penny-jbc-1230", item: "One Jr. Bacon Cheeseburger for $0.01", save: 3.5, chain: "Wendy's", cuisine: "burgers",
-    title: "1-cent Jr. Bacon Cheeseburger, Dec 30 only",
-    how: "Wendy's app or website, Rewards members, order for pickup. National Bacon Day offer. You must buy another item, such as fries, a drink or a Frosty. Participating stores",
-    value: 0.4, start: "2026-12-30", end: "2026-12-30", verified: true,
-    source: "https://sporked.com/article/wendys-penny-bacon-cheeseburger/"
-  },
-  {
     id: "tropical-score-2smoothie", item: "24 oz. smoothie for $2 (with a food item or Tropic Bowl)", save: 6.0, chain: "Tropical Smoothie", cuisine: "smoothie",
     title: "$2 24 oz. smoothie with food on Sundays and Mondays, code SCORE",
     code: "SCORE", how: "Tropical Smoothie app or website, order for pickup. Sundays and Mondays through Jan 11",
@@ -1218,13 +1204,6 @@ window.DEALS = [
     source: "https://www.moes.com/offers"
   },
   {
-    id: "whataburger-spicychicken-1230", item: "Spicy Chicken Sandwich (free with a medium fries and medium drink)", save: 6.5, chain: "Whataburger", cuisine: "burgers",
-    title: "Free Spicy Chicken Sandwich with medium fries and drink, ends Dec 30",
-    how: "Whataburger Rewards members. Check that the offer is in your account, then order in the app or online for pickup",
-    value: 0.45, end: "2026-12-30", verified: false,
-    source: "https://dealsfinders.com/free-spicy-chicken-sandwich-whataburger-20261230/"
-  },
-  {
     id: "whataburger-more-for-4", item: "One Jr. sandwich for $4 (Bacon & Cheese Whataburger Jr., Patty Melt Jr., or Honey BBQ or Buffalo Ranch Chicken Strip Jr.)", save: 1.5, chain: "Whataburger", cuisine: "burgers",
     title: "More for $4 menu, add small fries and a drink for $3",
     how: "Whataburger app or website, order for pickup, or in store. Prices vary by location. No end date listed",
@@ -1300,6 +1279,83 @@ window.DEALS = [
     how: "Dunkin' app, Rewards members, order ahead for pickup. Activate the offer first",
     value: 0.1, start: "2027-01-06", end: "2027-01-12", verified: false,
     source: "https://www.eatdrinkdeals.com/dunkin-donuts-coupon-dunkin-menu/"
+  },
+  {
+    id: "daves-bogo-peppermint-0110", item: "Second Top-Loaded Peppermint Oreo Shake free with one bought", save: 6.0, chain: "Dave's Hot Chicken", cuisine: "dessert",
+    title: "BOGO Top-Loaded Peppermint Oreo Shakes through Jan 10",
+    how: "Dave's Hot Chicken app or website, Frequent Fryer members, order for pickup. One per account, while supplies last",
+    value: 0.35, end: "2027-01-10", verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
+  {
+    id: "popeyes-25off-tenders", item: "3-piece Tenders Combo (regular side, biscuit and drink), 25% off", save: 2.8, chain: "Popeyes", cuisine: "chicken",
+    title: "25% off a 3-piece Tenders Combo",
+    how: "Popeyes app or website, order for pickup. One per order, no substitutions, not on third-party apps. No end date listed",
+    value: 0.25, verified: false,
+    source: "https://dealsfinders.com/fastfood-coupons/"
+  },
+  {
+    id: "crackerbarrel-peas-0101", item: "One individual side of black-eyed peas (free with any purchase)", save: 3.5, chain: "Cracker Barrel", cuisine: "sitdown",
+    title: "New Year's Day: free side of black-eyed peas with any purchase",
+    how: "Cracker Barrel, Jan 1 only, one per person. One listing says dine-in or carry-out, another says dine-in only, so call before ordering pickup",
+    value: 0.2, start: "2027-01-01", end: "2027-01-01", verified: false,
+    source: "https://www.dealsonmeals.app/events/new_years_day"
+  },
+  {
+    id: "sonic-tue-cheeseburger", item: "Sonic Cheeseburger, half off", save: 3.0, chain: "Sonic", cuisine: "burgers",
+    title: "Tuesdays after 5 PM: half-price cheeseburgers",
+    how: "Sonic app, Rewards members, order ahead for pickup. Tuesdays after 5 PM. No end date listed",
+    value: 0.3, windows: [{ days: [2], from: 17, to: 24 }], verified: false,
+    source: "https://www.brandeating.com/p/current-menu-promotions.html"
+  },
+  {
+    id: "kfc-large-side-1", item: "One large side for $1 (with a $10+ purchase)", save: 4.5, chain: "KFC", cuisine: "chicken",
+    title: "$1 large side with a $10+ order for KFC Rewards members",
+    how: "KFC app or website, Rewards members, order for pickup. Limited time, no end date listed",
+    value: 0.3, verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/new-years-restaurant-freebies"
+  },
+  {
+    id: "bk-walmartplus-25", item: "Whole digital order, 25% off", save: 3.0, chain: "Burger King", cuisine: "burgers",
+    title: "25% off digital orders for Walmart+ members, once a day",
+    how: "Needs a paid Walmart+ membership linked to Royal Perks. Order ahead in the Burger King app or website for pickup. No end date listed",
+    value: 0.25, verified: false,
+    source: "https://dealsfinders.com/fastfood-coupons/"
+  },
+  {
+    id: "habit-app-sides", item: "Tossed bites for $6, loaded fries for $4, or a crafted limeade for $2", save: 2.0, chain: "Habit Burger", cuisine: "burgers",
+    title: "$6 tossed bites, $4 loaded fries, $2 limeade for MyHabit members",
+    how: "Habit app or website, signed in to MyHabit, order for pickup. No end date listed",
+    value: 0.2, verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
+  {
+    id: "habit-free-kids-meal", item: "One Kids Meal (free with a $10+ online order, for a child 10 or under)", save: 6.0, chain: "Habit Burger", cuisine: "burgers",
+    title: "Free Kids Meal with a $10+ online order, Monday to Thursday",
+    how: "Habit app or website, MyHabit members, order for pickup. Once a week, some locations excluded. No end date listed",
+    value: 0.3, windows: [{ days: [1, 2, 3, 4] }], verified: false,
+    source: "https://dealsfinders.com/fastfood-coupons/"
+  },
+  {
+    id: "potbelly-skinny-799", item: "Skinny sandwich, chips and a regular drink for $7.99", save: 3.0, chain: "Potbelly", cuisine: "subs",
+    title: "$7.99 Skinny Combo",
+    how: "Potbelly in shop or app pickup, participating locations. No end date listed",
+    value: 0.25, verified: false,
+    source: "https://dealsfinders.com/fastfood-coupons/"
+  },
+  {
+    id: "insomnia-12get6", item: "Six cookies (free when you buy 12, limited-time flavors excluded)", save: 14.0, chain: "Insomnia Cookies", cuisine: "dessert",
+    title: "Buy 12 cookies, get 6 free",
+    how: "Insomnia Cookies website, choose pickup. Only worth it for a group, since you buy 12 first. Ends Jan 31 at 6 AM",
+    value: 0.33, end: "2027-01-30", verified: false,
+    source: "https://thefreebieguy.com/new-years-freebies-deals/"
+  },
+  {
+    id: "wendys-1off-chicken", item: "Crispy Chicken Sandwich or 4-piece nuggets, $1 off (with a $5+ purchase)", save: 1.0, chain: "Wendy's", cuisine: "chicken",
+    title: "$1 off a Crispy Chicken Sandwich or 4-piece nuggets with $5+",
+    how: "Wendy's app offer, order for pickup. No end date listed",
+    value: 0.1, verified: false,
+    source: "https://www.brandeating.com/p/current-menu-promotions.html"
   },
   // ---- Signed-in app offers (Uber Eats pickup feed, item prices read from each store page). Refreshed daily at 7:34 AM ET. ----
 ];
