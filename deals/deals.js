@@ -4,7 +4,7 @@
 // value = old fallback (0 to 1), used at half weight only when save is missing.
 // windows: when the deal runs. days: 0=Sun..6=Sat. from/to: local hour (24h). No windows = any time.
 // verified: false when the terms came from a headline or summary and need checking in the app.
-window.DEALS_CHECKED = "2027-01-01";
+window.DEALS_CHECKED = "2027-01-02";
 window.DEALS = [
   {
     id: "subway-happyhour", item: "Second footlong, half off", save: 5.0, chain: "Subway", cuisine: "subs",
@@ -270,13 +270,6 @@ window.DEALS = [
     title: "30 wings for $30 on Thursdays and Sundays",
     how: "Wingstop, Thursdays and Sundays through Jan 3. Up to three flavors. Order in store, online or in the app for carryout",
     value: 0.35, end: "2027-01-03", windows: [{ days: [0, 4] }], verified: false,
-    source: "https://dealsfinders.com/fastfood-coupons/"
-  },
-  {
-    id: "smashburger-bogo50", item: "Second menu item, half off", save: 4.5, chain: "Smashburger", cuisine: "burgers",
-    title: "Weekday afternoons: buy one item, get a second half off",
-    code: "SABOGO50", how: "Smashburger app, SmashRewards members, order for pickup. Weekdays 2 to 5 PM local, once a day. One listing says it runs through Jan 1, another said Dec 31",
-    value: 0.3, end: "2027-01-01", windows: [{ days: [1, 2, 3, 4, 5], from: 14, to: 17 }], verified: false,
     source: "https://dealsfinders.com/fastfood-coupons/"
   },
   {
@@ -558,13 +551,6 @@ window.DEALS = [
     code: "TOUCHDOWN", how: "Little Caesars app or website, choose pickup. Through Feb 14",
     value: 0.15, end: "2027-02-14", verified: false,
     source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-  },
-  {
-    id: "teriyakimadness-20off-1230", item: "Whole order, 20% off", save: 3.0, chain: "Teriyaki Madness", cuisine: "asian",
-    title: "20% off plus double points, Dec 30 to Jan 1",
-    how: "Teriyaki Madness app or website, Mad Rewards members, order for pickup",
-    value: 0.2, start: "2026-12-30", end: "2027-01-01", verified: false,
-    source: "https://thekrazycouponlady.com/tips/money/new-years-restaurant-freebies"
   },
   {
     id: "tijuanaflats-dessert-1228", item: "One dessert (free with any purchase)", save: 3.5, chain: "Tijuana Flats", cuisine: "mexican",
@@ -931,13 +917,6 @@ window.DEALS = [
     source: "https://fastfoodbrief.com/deals/promo-codes"
   },
   {
-    id: "krispykreme-2027-1230", item: "Two dozen doughnuts for $20.27: one Original Glazed and one assorted, or two Original Glazed", save: 16.0, chain: "Krispy Kreme", cuisine: "dessert",
-    title: "Two dozen for $20.27, Dec 30 to Jan 1",
-    how: "In shop, drive-thru, or order online for pickup. Limit four per order",
-    value: 0.5, start: "2026-12-30", end: "2027-01-01", verified: true,
-    source: "https://investors.krispykreme.com/news-releases/news-release-details/krispy-kremer-rolls-new-year-new-caramel-cookie-crumble-original"
-  },
-  {
     id: "wingstop-10free", item: "10 boneless wings (free with a $15+ order)", save: 11.0, chain: "Wingstop", cuisine: "chicken",
     title: "10 free boneless wings with $15+, code 10FREE",
     code: "10FREE", how: "Enter the code in the Wingstop app or website and choose carryout. Seen in one listing only, so test the code in your cart. Through Jan 9",
@@ -1141,13 +1120,6 @@ window.DEALS = [
     source: "https://dealsfinders.com/fastfood-coupons/"
   },
   {
-    id: "crackerbarrel-peas-0101", item: "One individual side of black-eyed peas (free with any purchase)", save: 3.5, chain: "Cracker Barrel", cuisine: "sitdown",
-    title: "New Year's Day: free side of black-eyed peas with any purchase",
-    how: "Cracker Barrel, Jan 1 only, one per person. One listing says dine-in or carry-out, another says dine-in only, so call before ordering pickup",
-    value: 0.2, start: "2027-01-01", end: "2027-01-01", verified: false,
-    source: "https://www.dealsonmeals.app/events/new_years_day"
-  },
-  {
     id: "sonic-tue-cheeseburger", item: "Sonic Cheeseburger, half off", save: 3.0, chain: "Sonic", cuisine: "burgers",
     title: "Tuesdays after 5 PM: half-price cheeseburgers",
     how: "Sonic app, Rewards members, order ahead for pickup. Tuesdays after 5 PM. No end date listed",
@@ -1266,6 +1238,83 @@ window.DEALS = [
     value: 0.5, windows: [{ days: [3] }], verified: false,
     source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
   },
+  {
+    id: "shakeshack-ourtreat-0104", item: "Second single ShackBurger free with one bought", save: 7.5, chain: "Shake Shack", cuisine: "burgers",
+    title: "BOGO single ShackBurger with code OURTREAT, through Jan 4",
+    code: "OURTREAT", how: "Shake Shack app or website, enter the code and choose pickup, or use an in-store kiosk. One free burger per order. Newer listings say it runs through Jan 4; older ones say Dec 31, so check the code works in your cart",
+    value: 0.5, end: "2027-01-04", verified: false,
+    source: "https://www.brandeating.com/2027/01/2027-new-years-deals-and-specials.html"
+  },
+  {
+    id: "greatamericancookies-0104", item: "One Original Chocolate Chip or Sugar Cookie", save: 3.0, chain: "Great American Cookies", cuisine: "dessert",
+    title: "Free cookie for rewards members, Jan 4 to 8",
+    how: "Great American Cookies Rewards members (free to join). One per member, in store, online or in the app for pickup",
+    value: 0.4, start: "2027-01-04", end: "2027-01-08", verified: true,
+    source: "https://totallythebomb.com/great-american-cookies-free-cookie-week-january-2027/"
+  },
+  {
+    id: "schlotzskys-weekend-bogo-jan", item: "Second sandwich, pizza, salad, flatbread, calzone or Mix & Match entree free with one bought", save: 10.0, chain: "Schlotzsky's", cuisine: "subs",
+    title: "Weekend Rewards BOGO entree, Saturdays and Sundays in January",
+    how: "Schlotzsky's app or website, select Rewards members only, so check your account. Apply the reward at checkout and choose pickup",
+    value: 0.5, start: "2027-01-02", end: "2027-01-31", windows: [{ days: [0, 6] }], verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
+  {
+    id: "arbys-bogo-side-jan", item: "Second side free with one side bought", save: 3.0, chain: "Arby's", cuisine: "burgers",
+    title: "BOGO side once a week for Arby's Rewards members, through January",
+    how: "Arby's app or website, Rewards members, order for pickup. Once a week",
+    value: 0.3, end: "2027-01-31", verified: false,
+    source: "https://www.brandeating.com/2027/01/2027-new-years-deals-and-specials.html"
+  },
+  {
+    id: "mcd-breakfast-meal-4", item: "Sausage McMuffin or Sausage Biscuit, hash browns and a small coffee for $4", save: 3.0, chain: "McDonald's", cuisine: "breakfast",
+    title: "$4 breakfast Meal Deal",
+    how: "McDonald's app, order for pickup during breakfast hours. Prices vary by store. No end date listed",
+    value: 0.35, windows: [{ days: [0, 1, 2, 3, 4, 5, 6], from: 5, to: 11 }], verified: false,
+    source: "https://dealsfinders.com/fastfood-coupons/"
+  },
+  {
+    id: "churchs-tue-2pc-half", item: "2-piece leg and thigh, half off", save: 2.5, chain: "Church's Texas Chicken", cuisine: "chicken",
+    title: "Tuesdays: 50% off a 2-piece leg and thigh",
+    how: "Church's Real Rewards members, one per member. Order in the app for pickup or in store. No end date listed",
+    value: 0.3, windows: [{ days: [2] }], verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
+  {
+    id: "wendys-biggie-bites-4", chain: "Wendy's", cuisine: "burgers",
+    title: "$4 Biggie Bites",
+    how: "Wendy's in store or app pickup. The listing does not say what is included. Prices vary by store. No end date listed",
+    value: 0.2, verified: false,
+    source: "https://fastfoodbrief.com/"
+  },
+  {
+    id: "checkers-unbeatable-4", chain: "Checkers", cuisine: "burgers",
+    title: "$4 Unbeatable Meal",
+    how: "Checkers in store or app pickup. The listing does not name what is in the meal, so check the menu. No end date listed",
+    value: 0.3, verified: false,
+    source: "https://www.brandeating.com/p/current-menu-promotions.html"
+  },
+  {
+    id: "tacobell-cravings-box-7", item: "Build Your Own Luxe Cravings Box for $7", save: 4.0, chain: "Taco Bell", cuisine: "mexican",
+    title: "$7 Build Your Own Luxe Cravings Box",
+    how: "Taco Bell app or website only, order for pickup. Prices vary by store. No end date listed",
+    value: 0.35, verified: false,
+    source: "https://www.brandeating.com/p/current-menu-promotions.html"
+  },
+  {
+    id: "kfc-holiday-family-1999", item: "10-piece Holiday Family Meal for $19.99", save: 8.0, chain: "KFC", cuisine: "chicken",
+    title: "$19.99 Holiday Family Meal (10-piece)",
+    how: "KFC in store or KFC app pickup. Seasonal with no end date listed, so check it is still on the menu",
+    value: 0.35, verified: false,
+    source: "https://fastfoodbrief.com/"
+  },
+  {
+    id: "dq-strip-basket-699", item: "4-piece Chicken Strip Basket with fries, a drink and a dip for $6.99", save: 3.5, chain: "Dairy Queen", cuisine: "chicken",
+    title: "$6.99 4-piece Chicken Strip Basket",
+    how: "Dairy Queen, order in store for takeout. Participating locations. Limited time, no end date listed",
+    value: 0.3, verified: false,
+    source: "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+  },
   // ---- Signed-in app offers (Uber Eats pickup feed, item prices read from each store page). Refreshed daily at 7:34 AM ET. ----
 ];
 
@@ -1346,7 +1395,9 @@ window.CHAINS = {
   "Taziki's": { re: /^taziki/i, cuisine: "mediterranean" },
   "Whataburger": { re: /whataburger/i, cuisine: "burgers" },
   "McAlister's Deli": { re: /mcalister'?s/i, cuisine: "subs" },
-  "Benihana": { re: /benihana/i, cuisine: "asian" }
+  "Benihana": { re: /benihana/i, cuisine: "asian" },
+  "Great American Cookies": { re: /great american cookie/i, cuisine: "dessert" },
+  "Dairy Queen": { re: /dairy queen|^dq\b/i, cuisine: "chicken" }
 };
 
 window.MED_RE = {
